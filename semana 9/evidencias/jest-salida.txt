@@ -1,0 +1,50 @@
+
+> lecturas-para-todos-cristian-nahuas-pfy2202-eft@1.0.0 test:coverage
+> jest --runInBand --coverage --json --outputFile=/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 9/evidencias/jest-resultados.json
+
+-------------------|---------|----------|---------|---------|-------------------
+File               | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
+-------------------|---------|----------|---------|---------|-------------------
+All files          |   99.19 |    98.84 |   98.33 |   99.56 |                   
+ src               |   96.87 |       95 |      90 |     100 |                   
+  App.jsx          |     100 |    94.44 |     100 |     100 | 63                
+  bootstrap.jsx    |    92.3 |      100 |   66.66 |     100 |                   
+  main.jsx         |     100 |      100 |     100 |     100 |                   
+ src/components    |     100 |      100 |     100 |     100 |                   
+  BookCard.jsx     |     100 |      100 |     100 |     100 |                   
+  Icon.jsx         |     100 |      100 |     100 |     100 |                   
+  LoanList.jsx     |     100 |      100 |     100 |     100 |                   
+  PageHeading.jsx  |     100 |      100 |     100 |     100 |                   
+  RequestState.jsx |     100 |      100 |     100 |     100 |                   
+ src/contracts     |     100 |      100 |     100 |     100 |                   
+  schemas.js       |     100 |      100 |     100 |     100 |                   
+ src/hooks         |     100 |      100 |     100 |     100 |                   
+  useResource.js   |     100 |      100 |     100 |     100 |                   
+ src/mocks         |     100 |      100 |     100 |     100 |                   
+  browser.js       |     100 |      100 |     100 |     100 |                   
+  data.js          |     100 |      100 |     100 |     100 |                   
+  handlers.js      |     100 |      100 |     100 |     100 |                   
+  library.js       |     100 |      100 |     100 |     100 |                   
+  schema.js        |     100 |      100 |     100 |     100 |                   
+ src/pages         |   98.46 |    98.07 |   97.22 |   98.38 |                   
+  Book.jsx         |     100 |      100 |     100 |     100 |                   
+  Catalog.jsx      |   95.23 |      100 |    92.3 |   94.73 | 43                
+  Guide.jsx        |     100 |      100 |     100 |     100 |                   
+  Home.jsx         |     100 |    83.33 |     100 |     100 | 39                
+  User.jsx         |     100 |      100 |     100 |     100 |                   
+  Users.jsx        |     100 |      100 |     100 |     100 |                   
+ src/services      |     100 |      100 |     100 |     100 |                   
+  api.js           |     100 |      100 |     100 |     100 |                   
+ src/state         |     100 |      100 |     100 |     100 |                   
+  selectors.js     |     100 |      100 |     100 |     100 |                   
+  store.js         |     100 |      100 |     100 |     100 |                   
+ src/utils         |     100 |      100 |     100 |     100 |                   
+  scenarios.js     |     100 |      100 |     100 |     100 |                   
+-------------------|---------|----------|---------|---------|-------------------
+
+Test Suites: 5 passed, 5 total
+Tests:       59 passed, 59 total
+Snapshots:   0 total
+Time:        7.749 s, estimated 8 s
+Ran all test suites.
+Test results written to: evidencias/jest-resultados.json

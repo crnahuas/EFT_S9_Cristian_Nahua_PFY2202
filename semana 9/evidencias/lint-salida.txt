@@ -1,0 +1,4 @@
+
+> lecturas-para-todos-cristian-nahuas-pfy2202-eft@1.0.0 lint
+> eslint . --max-warnings 0
+

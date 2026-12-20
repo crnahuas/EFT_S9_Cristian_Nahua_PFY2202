@@ -1,0 +1,33 @@
+name: Verificar biblioteca EFT
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: "semana 9"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: "semana 9/package-lock.json"
+      - run: npm ci
+      - run: npx cypress install
+      - run: npm run evidencias
+      - run: npx playwright install --with-deps chromium firefox webkit
+      - run: npm run test:navegadores
+      - run: node scripts/generar-evidencias.mjs --solo-informe
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: evidencias-biblioteca-eft
+          path: |
+            semana 9/coverage
+            semana 9/coverage-e2e
+            semana 9/evidencias
+          retention-days: 14

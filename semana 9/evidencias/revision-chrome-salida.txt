@@ -1,0 +1,279 @@
+
+> lecturas-para-todos-cristian-nahuas-pfy2202-eft@1.0.0 evidencias
+> node scripts/generar-evidencias.mjs
+
+
+> lecturas-para-todos-cristian-nahuas-pfy2202-eft@1.0.0 format:check
+> prettier --check "src/**/*.{js,jsx,css}" "tests/**/*.{js,jsx}" "cypress/**/*.js" "scripts/*.mjs" "*.{js,cjs,json,html}" "docs/*.md" README.md
+
+Checking formatting...
+All matched files use Prettier code style!
+
+> lecturas-para-todos-cristian-nahuas-pfy2202-eft@1.0.0 lint
+> eslint . --max-warnings 0
+
+
+> lecturas-para-todos-cristian-nahuas-pfy2202-eft@1.0.0 test:coverage
+> jest --runInBand --coverage --json --outputFile=evidencias/jest-resultados.json
+
+-------------------|---------|----------|---------|---------|-------------------
+File               | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
+-------------------|---------|----------|---------|---------|-------------------
+All files          |   99.19 |    98.84 |   98.33 |   99.56 |                   
+ src               |   96.87 |       95 |      90 |     100 |                   
+  App.jsx          |     100 |    94.44 |     100 |     100 | 63                
+  bootstrap.jsx    |    92.3 |      100 |   66.66 |     100 |                   
+  main.jsx         |     100 |      100 |     100 |     100 |                   
+ src/components    |     100 |      100 |     100 |     100 |                   
+  BookCard.jsx     |     100 |      100 |     100 |     100 |                   
+  Icon.jsx         |     100 |      100 |     100 |     100 |                   
+  LoanList.jsx     |     100 |      100 |     100 |     100 |                   
+  PageHeading.jsx  |     100 |      100 |     100 |     100 |                   
+  RequestState.jsx |     100 |      100 |     100 |     100 |                   
+ src/contracts     |     100 |      100 |     100 |     100 |                   
+  schemas.js       |     100 |      100 |     100 |     100 |                   
+ src/hooks         |     100 |      100 |     100 |     100 |                   
+  useResource.js   |     100 |      100 |     100 |     100 |                   
+ src/mocks         |     100 |      100 |     100 |     100 |                   
+  browser.js       |     100 |      100 |     100 |     100 |                   
+  data.js          |     100 |      100 |     100 |     100 |                   
+  handlers.js      |     100 |      100 |     100 |     100 |                   
+  library.js       |     100 |      100 |     100 |     100 |                   
+  schema.js        |     100 |      100 |     100 |     100 |                   
+ src/pages         |   98.46 |    98.07 |   97.22 |   98.38 |                   
+  Book.jsx         |     100 |      100 |     100 |     100 |                   
+  Catalog.jsx      |   95.23 |      100 |    92.3 |   94.73 | 43                
+  Guide.jsx        |     100 |      100 |     100 |     100 |                   
+  Home.jsx         |     100 |    83.33 |     100 |     100 | 39                
+  User.jsx         |     100 |      100 |     100 |     100 |                   
+  Users.jsx        |     100 |      100 |     100 |     100 |                   
+ src/services      |     100 |      100 |     100 |     100 |                   
+  api.js           |     100 |      100 |     100 |     100 |                   
+ src/state         |     100 |      100 |     100 |     100 |                   
+  selectors.js     |     100 |      100 |     100 |     100 |                   
+  store.js         |     100 |      100 |     100 |     100 |                   
+ src/utils         |     100 |      100 |     100 |     100 |                   
+  scenarios.js     |     100 |      100 |     100 |     100 |                   
+-------------------|---------|----------|---------|---------|-------------------
+
+Test Suites: 5 passed, 5 total
+Tests:       59 passed, 59 total
+Snapshots:   0 total
+Time:        8.061 s
+Ran all test suites.
+Test results written to: evidencias/jest-resultados.json
+
+> lecturas-para-todos-cristian-nahuas-pfy2202-eft@1.0.0 test:e2e
+> node scripts/ejecutar-cypress.mjs
+
+
+> lecturas-para-todos-cristian-nahuas-pfy2202-eft@1.0.0 build
+> vite build
+
+vite v8.3.8 building client environment for production...
+transforming...
+✓ 382 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                       0.71 kB │ gzip:   0.41 kB
+dist/assets/dm-sans-0-CB7WfZ8W.ttf   48.28 kB
+dist/assets/index-GhVC8ByD.css       30.55 kB │ gzip:   7.70 kB
+dist/assets/index-DTTyZ34o.js       318.83 kB │ gzip:  99.77 kB │ map: 1,636.86 kB
+dist/assets/browser-DkibvVjh.js     586.07 kB │ gzip: 201.24 kB │ map: 1,880.72 kB
+
+[plugin builtin:vite-reporter] 
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 252ms
+
+================================================================================
+
+  (Run Starting)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Cypress:        16.5.0                                                                         │
+  │ Browser:        Chrome 159 (headless)                                                          │
+  │ Node Version:   v24.21.0 (/usr/local/bin/node)                                                 │
+  │ Specs:          2 found (produccion.cy.js, recorridos.cy.js)                                   │
+  │ Searched:       cypress/e2e/**/*.cy.js                                                         │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  produccion.cy.js                                                                (1 of 2)
+
+
+  Producción sin simulaciones de error
+    ✓ 09 consulta REST y GraphQL ignora escenarios y admite recargas (892ms)
+
+
+  1 passing (2s)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        1                                                                                │
+  │ Passing:      1                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  2                                                                                │
+  │ Video:        false                                                                            │
+  │ Duration:     2 seconds                                                                        │
+  │ Spec Ran:     produccion.cy.js                                                                 │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+  (Screenshots)
+
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 9/evidenci    (1440x1880)
+     as/cypress/capturas/produccion.cy.js/09-consulta-REST-y-GraphQL-ignora-escenario               
+     s-y-admite-recargas-aplicacion.png                                                             
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 9/evidenci    (1920x1113)
+     as/cypress/capturas/produccion.cy.js/09-consulta-REST-y-GraphQL-ignora-escenario               
+     s-y-admite-recargas-runner.png                                                                 
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  recorridos.cy.js                                                                (2 of 2)
+
+
+  Lecturas para Todos: consultas completas
+    ✓ 01 entra sin login y elige un género desde el inicio (692ms)
+    ✓ 02 filtra busca recupera resultados y conserva filtros al volver (2528ms)
+    ✓ 03 conecta libro prestatario historial y disponibilidad coherente (2122ms)
+    ✓ 04 busca personas y distingue préstamo vencido y ausencia de préstamos (2236ms)
+    ✓ 05 recupera REST y GraphQL después de errores visibles (3001ms)
+    1) 06 informa carga catálogo vacío y recursos inexistentes
+    ✓ 07 recorre la consulta en móvil con menú accesible y sin desbordamiento (1936ms)
+    ✓ 08 explica la consulta y permite seguir cada paso (1634ms)
+
+
+  7 passing (1m)
+  1 failing
+
+  1) Lecturas para Todos: consultas completas
+       06 informa carga catálogo vacío y recursos inexistentes:
+     CypressError: Timed out after waiting `60000ms` for your remote page to load.
+
+Your page did not fire its `load` event within `60000ms`.
+
+You can try increasing the `pageLoadTimeout` value in `cypress.config.js` to wait longer.
+
+Browsers will not fire the `load` event until all stylesheets and scripts are done downloading.
+
+When this `load` event occurs, Cypress will continue running commands.
+      at timedOutWaitingForPageLoad (http://127.0.0.1:5179/__cypress/runner/cypress_runner.js:134235:64)
+      at <unknown> (http://127.0.0.1:5179/__cypress/runner/cypress_runner.js:135241:16)
+      at tryCatcher (http://127.0.0.1:5179/__cypress/runner/cypress_runner.js:1370:23)
+      at <unknown> (http://127.0.0.1:5179/__cypress/runner/cypress_runner.js:3749:41)
+      at tryCatcher (http://127.0.0.1:5179/__cypress/runner/cypress_runner.js:1370:23)
+      at Promise._settlePromiseFromHandler (http://127.0.0.1:5179/__cypress/runner/cypress_runner.js:1082:31)
+      at Promise._settlePromise (http://127.0.0.1:5179/__cypress/runner/cypress_runner.js:1139:18)
+      at Promise._settlePromise0 (http://127.0.0.1:5179/__cypress/runner/cypress_runner.js:1184:10)
+      at Promise._settlePromises (http://127.0.0.1:5179/__cypress/runner/cypress_runner.js:1260:18)
+      at _drainQueueStep (http://127.0.0.1:5179/__cypress/runner/cypress_runner.js:1970:12)
+      at _drainQueue (http://127.0.0.1:5179/__cypress/runner/cypress_runner.js:1963:9)
+      at Async._drainQueues (http://127.0.0.1:5179/__cypress/runner/cypress_runner.js:1979:5)
+      at Async.drainQueues (http://127.0.0.1:5179/__cypress/runner/cypress_runner.js:1849:14)
+
+
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        8                                                                                │
+  │ Passing:      7                                                                                │
+  │ Failing:      1                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  17                                                                               │
+  │ Video:        false                                                                            │
+  │ Duration:     1 minute, 26 seconds                                                             │
+  │ Spec Ran:     recorridos.cy.js                                                                 │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+  (Screenshots)
+
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 9/evidenci    (1440x7355)
+     as/cypress/capturas/recorridos.cy.js/01-entra-sin-login-y-elige-un-género-desde-               
+     el-inicio-aplicacion.png                                                                       
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 9/evidenci    (1920x1113)
+     as/cypress/capturas/recorridos.cy.js/01-entra-sin-login-y-elige-un-género-desde-               
+     el-inicio-runner.png                                                                           
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 9/evidenci    (1440x7355)
+     as/cypress/capturas/recorridos.cy.js/02-filtra-busca-recupera-resultados-y-conse               
+     rva-filtros-al-volver-aplicacion.png                                                           
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 9/evidenci    (1920x1113)
+     as/cypress/capturas/recorridos.cy.js/02-filtra-busca-recupera-resultados-y-conse               
+     rva-filtros-al-volver-runner.png                                                               
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 9/evidenci    (1440x1551)
+     as/cypress/capturas/recorridos.cy.js/03-conecta-libro-prestatario-historial-y-di               
+     sponibilidad-coherente-aplicacion.png                                                          
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 9/evidenci    (1920x1113)
+     as/cypress/capturas/recorridos.cy.js/03-conecta-libro-prestatario-historial-y-di               
+     sponibilidad-coherente-runner.png                                                              
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 9/evidenci    (1440x1675)
+     as/cypress/capturas/recorridos.cy.js/04-busca-personas-y-distingue-préstamo-venc               
+     ido-y-ausencia-de-préstamos-aplicacion.png                                                     
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 9/evidenci    (1920x1113)
+     as/cypress/capturas/recorridos.cy.js/04-busca-personas-y-distingue-préstamo-venc               
+     ido-y-ausencia-de-préstamos-runner.png                                                         
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 9/evidenci    (1440x1522)
+     as/cypress/capturas/recorridos.cy.js/05-recupera-REST-y-GraphQL-después-de-error               
+     es-visibles-aplicacion.png                                                                     
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 9/evidenci    (1920x1113)
+     as/cypress/capturas/recorridos.cy.js/05-recupera-REST-y-GraphQL-después-de-error               
+     es-visibles-runner.png                                                                         
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 9/evidenci    (1920x1113)
+     as/cypress/capturas/recorridos.cy.js/Lecturas para Todos consultas completas --                
+     06 informa carga catálogo vacío y recursos inexistentes (failed).png                           
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 9/evidenci    (1440x7355)
+     as/cypress/capturas/recorridos.cy.js/06-informa-carga-catálogo-vacío-y-recursos-               
+     inexistentes-aplicacion.png                                                                    
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 9/evidenci    (1920x1113)
+     as/cypress/capturas/recorridos.cy.js/06-informa-carga-catálogo-vacío-y-recursos-               
+     inexistentes-runner.png                                                                        
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 9/evidenci     (390x1950)
+     as/cypress/capturas/recorridos.cy.js/07-recorre-la-consulta-en-móvil-con-menú-ac               
+     cesible-y-sin-desbordamiento-aplicacion.png                                                    
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 9/evidenci    (1920x1113)
+     as/cypress/capturas/recorridos.cy.js/07-recorre-la-consulta-en-móvil-con-menú-ac               
+     cesible-y-sin-desbordamiento-runner.png                                                        
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 9/evidenci    (1440x7355)
+     as/cypress/capturas/recorridos.cy.js/08-explica-la-consulta-y-permite-seguir-cad               
+     a-paso-aplicacion.png                                                                          
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 9/evidenci    (1920x1113)
+     as/cypress/capturas/recorridos.cy.js/08-explica-la-consulta-y-permite-seguir-cad               
+     a-paso-runner.png                                                                              
+
+
+=============================== Coverage summary ===============================
+Statements   : 78.11% ( 382/489 )
+Branches     : 67.5% ( 214/317 )
+Functions    : 85.05% ( 148/174 )
+Lines        : 82.26% ( 348/423 )
+================================================================================
+
+================================================================================
+
+  (Run Finished)
+
+
+       Spec                                              Tests  Passing  Failing  Pending  Skipped  
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ ✔  produccion.cy.js                         00:02        1        1        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ ✖  recorridos.cy.js                         01:26        8        7        1        -        - │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+    ✖  1 of 2 failed (50%)                      01:28        9        8        1        -        -  
+
+Error: Cypress terminó sin completar toda la suite correctamente
+    at file:///Users/cristian/Documents/Duoc%20IX%20Periodo%20/Desarrollo%20Frontend/semana%209/scripts/ejecutar-cypress.mjs:88:11

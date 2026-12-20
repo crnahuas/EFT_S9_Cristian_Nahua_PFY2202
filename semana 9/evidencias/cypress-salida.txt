@@ -1,0 +1,188 @@
+
+> lecturas-para-todos-cristian-nahuas-pfy2202-eft@1.0.0 test:e2e
+> node scripts/ejecutar-cypress.mjs
+
+
+> lecturas-para-todos-cristian-nahuas-pfy2202-eft@1.0.0 build
+> vite build
+
+vite v8.3.8 building client environment for production...
+transforming...
+✓ 382 modules transformed.
+rendering chunks...
+computing gzip size...
+../semana 9 - material de apoyo/dist/index.html                       0.71 kB │ gzip:   0.41 kB
+../semana 9 - material de apoyo/dist/assets/dm-sans-0-CB7WfZ8W.ttf   48.28 kB
+../semana 9 - material de apoyo/dist/assets/index-DIBZYu5Y.css       31.77 kB │ gzip:   7.92 kB
+../semana 9 - material de apoyo/dist/assets/index-GI_hW9q4.js       318.83 kB │ gzip:  99.77 kB │ map: 1,637.53 kB
+../semana 9 - material de apoyo/dist/assets/browser-DkibvVjh.js     586.07 kB │ gzip: 201.24 kB │ map: 1,882.96 kB
+
+[plugin builtin:vite-reporter] 
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 212ms
+
+================================================================================
+
+  (Run Starting)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Cypress:        16.5.0                                                                         │
+  │ Browser:        Electron 150 (headless) (deprecated)                                           │
+  │ Node Version:   v24.21.0 (/usr/local/bin/node)                                                 │
+  │ Specs:          2 found (produccion.cy.js, recorridos.cy.js)                                   │
+  │ Searched:       cypress/e2e/**/*.cy.js                                                         │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+Warning: The Electron browser is deprecated as a test browser and will be removed in a future version of Cypress.
+
+Switch to Chrome or another installed browser to avoid a breaking change when you upgrade.
+
+Read more about supported browsers: https://on.cypress.io/launching-browsers
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  produccion.cy.js                                                                (1 of 2)
+
+
+  Producción sin simulaciones de error
+    ✓ 09 consulta REST y GraphQL ignora escenarios y admite recargas (787ms)
+
+
+  1 passing (2s)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        1                                                                                │
+  │ Passing:      1                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  2                                                                                │
+  │ Video:        false                                                                            │
+  │ Duration:     1 second                                                                         │
+  │ Spec Ran:     produccion.cy.js                                                                 │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+  (Screenshots)
+
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 9/evidenci    (1280x1880)
+     as/cypress/capturas/produccion.cy.js/09-consulta-REST-y-GraphQL-ignora-escenario               
+     s-y-admite-recargas-aplicacion.png                                                             
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 9/evidenci     (1280x720)
+     as/cypress/capturas/produccion.cy.js/09-consulta-REST-y-GraphQL-ignora-escenario               
+     s-y-admite-recargas-runner.png                                                                 
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  recorridos.cy.js                                                                (2 of 2)
+
+
+  Lecturas para Todos: consultas completas
+    ✓ 01 entra sin login y elige un género desde el inicio (684ms)
+    ✓ 02 filtra busca recupera resultados y conserva filtros al volver (1280ms)
+    ✓ 03 conecta libro prestatario historial y disponibilidad coherente (901ms)
+    ✓ 04 busca personas y distingue préstamo vencido y ausencia de préstamos (1002ms)
+    ✓ 05 recupera REST y GraphQL después de errores visibles (534ms)
+    ✓ 06 informa carga catálogo vacío y recursos inexistentes (1576ms)
+    ✓ 07 recorre la consulta en móvil con menú accesible y sin desbordamiento (676ms)
+    ✓ 08 explica la consulta y permite seguir cada paso (370ms)
+
+
+  8 passing (13s)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        8                                                                                │
+  │ Passing:      8                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  16                                                                               │
+  │ Video:        false                                                                            │
+  │ Duration:     13 seconds                                                                       │
+  │ Spec Ran:     recorridos.cy.js                                                                 │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+  (Screenshots)
+
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 9/evidenci    (1280x7355)
+     as/cypress/capturas/recorridos.cy.js/01-entra-sin-login-y-elige-un-género-desde-               
+     el-inicio-aplicacion.png                                                                       
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 9/evidenci     (1280x720)
+     as/cypress/capturas/recorridos.cy.js/01-entra-sin-login-y-elige-un-género-desde-               
+     el-inicio-runner.png                                                                           
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 9/evidenci    (1280x7355)
+     as/cypress/capturas/recorridos.cy.js/02-filtra-busca-recupera-resultados-y-conse               
+     rva-filtros-al-volver-aplicacion.png                                                           
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 9/evidenci     (1280x720)
+     as/cypress/capturas/recorridos.cy.js/02-filtra-busca-recupera-resultados-y-conse               
+     rva-filtros-al-volver-runner.png                                                               
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 9/evidenci    (1280x1551)
+     as/cypress/capturas/recorridos.cy.js/03-conecta-libro-prestatario-historial-y-di               
+     sponibilidad-coherente-aplicacion.png                                                          
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 9/evidenci     (1280x720)
+     as/cypress/capturas/recorridos.cy.js/03-conecta-libro-prestatario-historial-y-di               
+     sponibilidad-coherente-runner.png                                                              
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 9/evidenci    (1280x1675)
+     as/cypress/capturas/recorridos.cy.js/04-busca-personas-y-distingue-préstamo-venc               
+     ido-y-ausencia-de-préstamos-aplicacion.png                                                     
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 9/evidenci     (1280x720)
+     as/cypress/capturas/recorridos.cy.js/04-busca-personas-y-distingue-préstamo-venc               
+     ido-y-ausencia-de-préstamos-runner.png                                                         
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 9/evidenci    (1280x1522)
+     as/cypress/capturas/recorridos.cy.js/05-recupera-REST-y-GraphQL-después-de-error               
+     es-visibles-aplicacion.png                                                                     
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 9/evidenci     (1280x720)
+     as/cypress/capturas/recorridos.cy.js/05-recupera-REST-y-GraphQL-después-de-error               
+     es-visibles-runner.png                                                                         
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 9/evidenci    (1280x2591)
+     as/cypress/capturas/recorridos.cy.js/06-informa-carga-catálogo-vacío-y-recursos-               
+     inexistentes-aplicacion.png                                                                    
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 9/evidenci     (1280x720)
+     as/cypress/capturas/recorridos.cy.js/06-informa-carga-catálogo-vacío-y-recursos-               
+     inexistentes-runner.png                                                                        
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 9/evidenci     (390x1950)
+     as/cypress/capturas/recorridos.cy.js/07-recorre-la-consulta-en-móvil-con-menú-ac               
+     cesible-y-sin-desbordamiento-aplicacion.png                                                    
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 9/evidenci     (1280x720)
+     as/cypress/capturas/recorridos.cy.js/07-recorre-la-consulta-en-móvil-con-menú-ac               
+     cesible-y-sin-desbordamiento-runner.png                                                        
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 9/evidenci    (1280x7355)
+     as/cypress/capturas/recorridos.cy.js/08-explica-la-consulta-y-permite-seguir-cad               
+     a-paso-aplicacion.png                                                                          
+  -  /Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 9/evidenci     (1280x720)
+     as/cypress/capturas/recorridos.cy.js/08-explica-la-consulta-y-permite-seguir-cad               
+     a-paso-runner.png                                                                              
+
+
+=============================== Coverage summary ===============================
+Statements   : 78.32% ( 383/489 )
+Branches     : 68.45% ( 217/317 )
+Functions    : 85.05% ( 148/174 )
+Lines        : 82.26% ( 348/423 )
+================================================================================
+
+================================================================================
+
+  (Run Finished)
+
+
+       Spec                                              Tests  Passing  Failing  Pending  Skipped  
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ ✔  produccion.cy.js                         00:01        1        1        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ ✔  recorridos.cy.js                         00:13        8        8        -        -        - │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+    ✔  All specs passed!                        00:15        9        9        -        -        -  
+

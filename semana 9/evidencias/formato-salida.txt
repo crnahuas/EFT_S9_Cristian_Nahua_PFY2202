@@ -1,0 +1,6 @@
+
+> lecturas-para-todos-cristian-nahuas-pfy2202-eft@1.0.0 format:check
+> prettier --check "src/**/*.{js,jsx,css}" "tests/**/*.{js,jsx}" "cypress/**/*.js" "scripts/*.{mjs,cjs}" "*.{js,cjs,json,html}"
+
+Checking formatting...
+All matched files use Prettier code style!

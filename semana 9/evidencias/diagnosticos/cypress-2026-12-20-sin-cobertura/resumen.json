@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-20T21:49:50.210Z",
+  "timezone": "America/Santiago",
+  "ok": false,
+  "checks": [
+    {
+      "name": "Prettier",
+      "code": 0,
+      "file": "formato-salida.txt"
+    },
+    {
+      "name": "ESLint",
+      "code": 0,
+      "file": "lint-salida.txt"
+    },
+    {
+      "name": "Jest y RTL",
+      "code": 0,
+      "file": "jest-salida.txt"
+    },
+    {
+      "name": "Cypress E2E",
+      "code": 1,
+      "file": "cypress-salida.txt"
+    }
+  ],
+  "jest": {
+    "tests": 59,
+    "passed": 59,
+    "failed": 0,
+    "pending": 0,
+    "todo": 0
+  },
+  "coverage": {
+    "lines": {
+      "total": 229,
+      "covered": 228,
+      "skipped": 0,
+      "pct": 99.56
+    },
+    "statements": {
+      "total": 248,
+      "covered": 246,
+      "skipped": 0,
+      "pct": 99.19
+    },
+    "functions": {
+      "total": 120,
+      "covered": 118,
+      "skipped": 0,
+      "pct": 98.33
+    },
+    "branches": {
+      "total": 173,
+      "covered": 171,
+      "skipped": 0,
+      "pct": 98.84
+    },
+    "branchesTrue": {
+      "total": 0,
+      "covered": 0,
+      "skipped": 0,
+      "pct": 100
+    }
+  },
+  "cypress": [
+    {
+      "mode": "desarrollo",
+      "tests": 0,
+      "passed": 0,
+      "failed": 0
+    },
+    {
+      "mode": "produccion",
+      "tests": 0,
+      "passed": 0,
+      "failed": 0
+    }
+  ],
+  "playwright": {
+    "startTime": "2026-12-20T02:46:09.201Z",
+    "duration": 14478.903,
+    "expected": 12,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

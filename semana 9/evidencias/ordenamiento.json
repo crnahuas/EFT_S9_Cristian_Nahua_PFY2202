@@ -1,0 +1,22 @@
+{
+  "proyecto": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 9",
+  "apoyo": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 9 - material de apoyo",
+  "comandos_verificados": [
+    "npm run evidencias",
+    "npm run build",
+    "npm run test:navegadores",
+    "npm run informes"
+  ],
+  "resumen_ok": true,
+  "unitarias": 59,
+  "cypress": 9,
+  "playwright": 12,
+  "evidencias_en_proyecto": true,
+  "documentacion_auxiliar_fuera": true,
+  "carpetas_evidencia": [
+    "evidencias",
+    "coverage",
+    "coverage-e2e",
+    "test-results"
+  ]
+}
