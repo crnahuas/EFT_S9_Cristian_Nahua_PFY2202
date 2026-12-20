@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-20T22:24:38.102Z",
+  "repository": "https://github.com/crnahuas/EFT_S9_Cristian_Nahuas",
+  "url": "https://crnahuas.github.io/EFT_S9_Cristian_Nahuas/",
+  "branch": "gh-pages",
+  "ok": true,
+  "checks": [
+    "HTTPS 200",
+    "REST GET 200",
+    "GraphQL BookDetail y UserDetail 200",
+    "Copias 1 disponible, 2 prestadas, 3 total",
+    "Portada cargada",
+    "Perfil e historial de Camila",
+    "Recarga directa de perfil",
+    "Móvil 390x844 sin desbordamiento",
+    "Service Worker en la ruta del repositorio",
+    "Sin errores JavaScript"
+  ],
+  "requests": [
+    {
+      "url": "https://crnahuas.github.io/EFT_S9_Cristian_Nahuas/api/catalog",
+      "method": "GET",
+      "status": 200
+    },
+    {
+      "url": "https://crnahuas.github.io/EFT_S9_Cristian_Nahuas/graphql",
+      "method": "POST",
+      "status": 200
+    },
+    {
+      "url": "https://crnahuas.github.io/EFT_S9_Cristian_Nahuas/graphql",
+      "method": "POST",
+      "status": 200
+    },
+    {
+      "url": "https://crnahuas.github.io/EFT_S9_Cristian_Nahuas/graphql",
+      "method": "POST",
+      "status": 200
+    }
+  ],
+  "serviceWorker": "https://crnahuas.github.io/EFT_S9_Cristian_Nahuas/mockServiceWorker.js"
+}

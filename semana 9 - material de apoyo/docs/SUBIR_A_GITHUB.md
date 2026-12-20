@@ -1,10 +1,12 @@
 # Subir Lecturas para Todos a GitHub
 
+**Publicado:** [EFT_S9_Cristian_Nahuas](https://github.com/crnahuas/EFT_S9_Cristian_Nahuas). **Aplicación:** [GitHub Pages](https://crnahuas.github.io/EFT_S9_Cristian_Nahuas/). `main` conserva el código y las evidencias; `gh-pages` contiene la compilación publicada.
+
 La copia preparada está en `entrega/lecturas-para-todos-eft-github/`, dentro del material de apoyo. Contiene código, documentación y evidencias. Conserva las dos carpetas al mismo nivel y tiene un README y un workflow en la raíz.
 
 ## Publicar la copia preparada
 
-1. En GitHub crea un repositorio **público**. Puedes usar el nombre `lecturas-para-todos-eft`. Déjalo vacío: el README y los archivos iniciales ya están preparados localmente.
+1. En GitHub crea un repositorio **público**. El nombre de esta entrega es `EFT_S9_Cristian_Nahuas`. Déjalo vacío: el README y los archivos iniciales ya están preparados localmente.
 2. Abre esta carpeta en tu editor o cliente Git:
 
    ```text
@@ -23,7 +25,7 @@ La copia preparada está en `entrega/lecturas-para-todos-eft-github/`, dentro de
 4. Abre el repositorio en una ventana privada y comprueba el README, ambas carpetas y las evidencias. Revisa también la pestaña **Actions**.
 5. Copia el enlace público para AVA y para mostrarlo al cerrar la presentación.
 
-La publicación del código y la publicación de una web con GitHub Pages son tareas distintas. Esta preparación deja listo el repositorio de código.
+El código y la web están publicados. Los pasos anteriores quedan como referencia para una publicación nueva.
 
 ## Contenido preparado
 

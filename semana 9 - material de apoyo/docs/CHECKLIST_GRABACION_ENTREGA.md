@@ -11,9 +11,11 @@ El código permanece en `semana 9/`. Los documentos auxiliares y guiones están 
 
 ## Resultado de la revisión
 
+**Web publicada:** [Lecturas para Todos](https://crnahuas.github.io/EFT_S9_Cristian_Nahuas/). **Repositorio:** [EFT_S9_Cristian_Nahuas](https://github.com/crnahuas/EFT_S9_Cristian_Nahuas).
+
 El guion cubre los ocho criterios de la pauta. Se corrigieron omisiones de demostración y el orden de actualización de entregables. No se detectó una función del caso que deba añadirse a la aplicación para realizar este recorrido.
 
-Lo principal pendiente es publicar y comprobar el repositorio, ensayar la exposición, grabar en Kaltura y completar la entrega en AVA. No se recibió un enlace público ni un enlace al video que permitan acreditar esos pasos. La ausencia de enlaces en esta revisión no permite afirmar si se realizaron en otro lugar.
+El repositorio público y la web están publicados y comprobados. Siguen pendientes de acreditar el ensayo, la grabación en Kaltura y la entrega en AVA. La verificación del sitio está en `evidencias/publicacion-github-pages.json`.
 
 ## Simplificación del guion · 20 de diciembre de 2026
 
@@ -86,8 +88,8 @@ La tabla indica dónde se demuestra cada criterio; no asigna puntajes ni una cal
 
 - [ ] Revisar en AVA el instructivo de Kaltura y cualquier indicación adicional de duración o formato del video. No se recibió ese instructivo en los archivos revisados.
 - [ ] Confirmar con el docente el nombre y formato final de entrega: el material mezcla EFT de semana 9 con un HTML llamado Semana1.
-- [ ] Crear/publicar el repositorio público o aportar su URL si ya existe.
-- [ ] Abrir el repositorio en una ventana privada y comprobar que muestra código, recursos, pruebas, `package.json`, `package-lock.json` y documentación.
+- [x] Repositorio público publicado: [EFT_S9_Cristian_Nahuas](https://github.com/crnahuas/EFT_S9_Cristian_Nahuas).
+- [x] Comprobar sin autenticación el acceso público al código, recursos, pruebas, documentación, `package.json` y `package-lock.json`.
 - [ ] Hacer un ensayo cronometrado con los cambios de pantalla y la búsqueda de fragmentos de código. Ajustar el tiempo a cualquier instrucción adicional del curso.
 - [ ] Probar unos segundos de captura de voz y pantalla en Kaltura; comprobar volumen y legibilidad de navegador, editor y terminal.
 - [ ] Preparar las dos terminales y comprobar que no quedan servidores adicionales ocupando los puertos de las pruebas.
@@ -119,4 +121,4 @@ Marca cada punto después de revisar el video, no solo por tener su texto prepar
 - [ ] Subir a AVA los archivos y enlaces que correspondan al formato confirmado: código/ZIP, documento de capturas, GitHub y video.
 - [ ] Reabrir lo subido, comprobar los enlaces y guardar el comprobante de entrega que proporcione la plataforma.
 
-La publicación de GitHub y los pasos de Kaltura/AVA requieren las cuentas del alumno y no se han realizado como parte de esta revisión del guion. Tener los documentos preparados no permite marcar esas casillas como completadas.
+El repositorio y GitHub Pages se publicaron el 20 de diciembre de 2026. Los pasos de Kaltura/AVA requieren la cuenta del alumno y siguen pendientes de acreditar. Tener los documentos preparados no permite marcar esas casillas como completadas.

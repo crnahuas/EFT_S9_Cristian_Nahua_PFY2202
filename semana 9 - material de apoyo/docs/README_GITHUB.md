@@ -1,5 +1,8 @@
 # Lecturas para Todos
 
+**Aplicación publicada:** [Abrir la biblioteca](https://crnahuas.github.io/EFT_S9_Cristian_Nahuas/)  
+**Repositorio:** [EFT_S9_Cristian_Nahuas](https://github.com/crnahuas/EFT_S9_Cristian_Nahuas)
+
 Biblioteca de consulta desarrollada por **Cristián Nahuas** para la EFT de **Desarrollo Frontend II · PFY2202 · Semana 9**.
 
 Permite buscar libros por título, autor o ISBN, filtrar por género y disponibilidad, consultar las copias prestadas y revisar los préstamos e historial de cada persona. Cada género muestra un máximo de diez libros después de aplicar la búsqueda. El alcance es de consulta, con acceso directo.

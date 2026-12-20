@@ -2,9 +2,8 @@
 > lecturas-para-todos-cristian-nahuas-pfy2202-eft@1.0.0 dev
 > vite --host 127.0.0.1 --port 5179 --strictPort
 
-6:51:37 PM [vite] (client) Re-optimizing dependencies because vite config has changed
 
-  VITE v8.3.8  ready in 157 ms
+  VITE v8.3.8  ready in 236 ms
 
   ➜  Local:   http://127.0.0.1:5179/
 
@@ -34,3 +33,58 @@ Files in the public directory are served at the root path.
 Instead of /public/fonts/dm-sans-0.ttf, use /fonts/dm-sans-0.ttf.
 Files in the public directory are served at the root path.
 Instead of /public/fonts/dm-sans-0.ttf, use /fonts/dm-sans-0.ttf.
+7:27:10 PM [vite] (client) page reload coverage-e2e/index.html
+7:27:10 PM [vite] (client) page reload coverage-e2e/src/App.jsx.html
+7:27:10 PM [vite] (client) page reload coverage-e2e/src/index.html
+7:27:10 PM [vite] (client) page reload coverage-e2e/src/bootstrap.jsx.html
+7:27:10 PM [vite] (client) page reload coverage-e2e/src/main.jsx.html
+7:27:10 PM [vite] (client) page reload coverage-e2e/src/mocks/browser.js.html
+7:27:10 PM [vite] (client) page reload coverage-e2e/src/mocks/data.js.html
+7:27:10 PM [vite] (client) page reload coverage-e2e/src/mocks/handlers.js.html
+7:27:10 PM [vite] (client) page reload coverage-e2e/src/mocks/index.html
+7:27:10 PM [vite] (client) page reload coverage-e2e/src/mocks/library.js.html
+7:27:10 PM [vite] (client) page reload coverage-e2e/src/mocks/schema.js.html
+7:27:10 PM [vite] (client) page reload coverage-e2e/src/hooks/index.html
+7:27:10 PM [vite] (client) page reload coverage-e2e/src/hooks/useResource.js.html
+7:27:10 PM [vite] (client) page reload coverage-e2e/src/contracts/index.html
+7:27:10 PM [vite] (client) page reload coverage-e2e/src/contracts/schemas.js.html
+7:27:10 PM [vite] (client) page reload coverage-e2e/src/components/BookCard.jsx.html
+7:27:10 PM [vite] (client) page reload coverage-e2e/src/components/Icon.jsx.html
+7:27:10 PM [vite] (client) page reload coverage-e2e/src/components/LoanList.jsx.html
+7:27:10 PM [vite] (client) page reload coverage-e2e/src/components/PageHeading.jsx.html
+7:27:10 PM [vite] (client) page reload coverage-e2e/src/components/RequestState.jsx.html
+7:27:10 PM [vite] (client) page reload coverage-e2e/src/components/index.html
+7:27:10 PM [vite] (client) page reload coverage-e2e/src/index.html
+7:27:10 PM [vite] (client) page reload coverage-e2e/src/App.jsx.html
+7:27:10 PM [vite] (client) page reload coverage-e2e/src/bootstrap.jsx.html
+7:27:10 PM [vite] (client) page reload coverage-e2e/src/main.jsx.html
+7:27:10 PM [vite] (client) page reload coverage-e2e/src/components/index.html
+7:27:10 PM [vite] (client) page reload coverage-e2e/src/components/BookCard.jsx.html
+7:27:10 PM [vite] (client) page reload coverage-e2e/src/components/Icon.jsx.html
+7:27:10 PM [vite] (client) page reload coverage-e2e/src/components/LoanList.jsx.html
+7:27:10 PM [vite] (client) page reload coverage-e2e/src/components/PageHeading.jsx.html
+7:27:10 PM [vite] (client) page reload coverage-e2e/src/components/RequestState.jsx.html
+7:27:10 PM [vite] (client) page reload coverage-e2e/src/contracts/index.html
+7:27:10 PM [vite] (client) page reload coverage-e2e/src/hooks/index.html
+7:27:10 PM [vite] (client) page reload coverage-e2e/src/contracts/schemas.js.html
+7:27:10 PM [vite] (client) page reload coverage-e2e/src/hooks/useResource.js.html
+7:27:10 PM [vite] (client) page reload coverage-e2e/src/mocks/index.html
+7:27:10 PM [vite] (client) page reload coverage-e2e/src/mocks/browser.js.html
+7:27:10 PM [vite] (client) page reload coverage-e2e/src/mocks/data.js.html
+7:27:10 PM [vite] (client) page reload coverage-e2e/src/mocks/library.js.html
+7:27:10 PM [vite] (client) page reload coverage-e2e/src/mocks/handlers.js.html
+7:27:10 PM [vite] (client) page reload coverage-e2e/src/mocks/schema.js.html
+7:27:10 PM [vite] (client) page reload coverage-e2e/src/pages/index.html
+7:27:10 PM [vite] (client) page reload coverage-e2e/src/pages/Book.jsx.html
+7:27:10 PM [vite] (client) page reload coverage-e2e/src/pages/Catalog.jsx.html
+7:27:10 PM [vite] (client) page reload coverage-e2e/src/pages/Guide.jsx.html
+7:27:10 PM [vite] (client) page reload coverage-e2e/src/pages/Home.jsx.html
+7:27:10 PM [vite] (client) page reload coverage-e2e/src/pages/User.jsx.html
+7:27:10 PM [vite] (client) page reload coverage-e2e/src/pages/Users.jsx.html
+7:27:10 PM [vite] (client) page reload coverage-e2e/src/services/index.html
+7:27:10 PM [vite] (client) page reload coverage-e2e/src/services/api.js.html
+7:27:10 PM [vite] (client) page reload coverage-e2e/src/state/index.html
+7:27:10 PM [vite] (client) page reload coverage-e2e/src/state/selectors.js.html
+7:27:10 PM [vite] (client) page reload coverage-e2e/src/state/store.js.html
+7:27:10 PM [vite] (client) page reload coverage-e2e/src/utils/index.html
+7:27:10 PM [vite] (client) page reload coverage-e2e/src/utils/scenarios.js.html

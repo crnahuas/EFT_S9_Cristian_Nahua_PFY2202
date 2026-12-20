@@ -30,8 +30,8 @@ export default defineConfig({
         coverage = libCoverage.createCoverageMap({});
       });
       on("task", {
-        "coverage:merge"(value) {
-          coverage.merge(value);
+        "coverage:merge"(snapshot) {
+          coverage.merge(JSON.parse(snapshot));
           return null;
         },
       });

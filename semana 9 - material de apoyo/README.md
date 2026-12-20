@@ -1,5 +1,8 @@
 # Lecturas para Todos
 
+**Aplicación publicada:** [Abrir la biblioteca](https://crnahuas.github.io/EFT_S9_Cristian_Nahuas/)  
+**Repositorio público:** [EFT_S9_Cristian_Nahuas](https://github.com/crnahuas/EFT_S9_Cristian_Nahuas)
+
 La carpeta hermana `semana 9/` contiene la aplicación, las pruebas, `evidencias/`, `coverage/`, `coverage-e2e/` y `test-results/`. Las evidencias forman parte del proyecto, incluidos registros, capturas e informe PDF. Esta carpeta `semana 9 - material de apoyo/` conserva guiones, documentación auxiliar, compilación, entregables y archivo de temporales. Los comandos `npm` de esta guía se ejecutan desde `semana 9/`. Las rutas `src/`, `public/`, `tests/` y `scripts/*.mjs` corresponden a esa carpeta del proyecto.
 
 La distribución conserva las dos carpetas al mismo nivel. `scripts/rutas.cjs` centraliza las salidas y admite una ubicación alternativa mediante `EFT_APOYO_DIR`. Para consultar los informes, ejecuta `npm run informes` desde el proyecto y abre `http://127.0.0.1:4188/evidencias/informe.html`.
@@ -118,4 +121,4 @@ El [checklist de grabación y entrega](docs/CHECKLIST_GRABACION_ENTREGA.md) dist
 
 La [revisión de cumplimiento](docs/REVISION_EFT.md) registra los requisitos comprobados, las coberturas medidas y los pasos externos pendientes.
 
-La grabación personal en Kaltura, la publicación del repositorio público y la carga en AVA son pasos externos pendientes. El texto de entrega de las instrucciones menciona un HTML con nombre de Semana1, pese a tratarse de la EFT de semana 9: confirma con el docente el nombre final sin alterar el contenido del proyecto.
+La aplicación y el repositorio público están publicados. La grabación personal en Kaltura y la carga en AVA son pasos externos pendientes. El texto de entrega de las instrucciones menciona un HTML con nombre de Semana1, pese a tratarse de la EFT de semana 9: confirma con el docente el nombre final sin alterar el contenido del proyecto.

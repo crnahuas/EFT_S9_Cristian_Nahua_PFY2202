@@ -94,7 +94,7 @@ pdf.setFont('Helvetica', 9)
 pdf.setFillColor(gray)
 pdf.drawString(42, 96, 'Los informes de Jest y E2E se miden por separado. Las capturas siguientes proceden de la aplicación ejecutada.')
 pdf.drawString(42, 78, 'Fuentes de verificación: evidencias/resumen.json, logs, capturas y reportes de cobertura incluidos en el proyecto.')
-pdf.drawString(42, 60, 'La grabación personal en Kaltura y la publicación del repositorio público son pasos externos pendientes.')
+pdf.drawString(42, 60, 'La grabación personal en Kaltura y la entrega en AVA son pasos externos pendientes.')
 pdf.showPage()
 for page, (title, filename, caption) in enumerate(figures, start=2):
     frame(page, title, 'Captura original de Chromium; sin alterar el contenido de la aplicación')
