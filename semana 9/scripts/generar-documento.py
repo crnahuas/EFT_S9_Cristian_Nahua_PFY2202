@@ -12,7 +12,7 @@ from reportlab.lib.colors import HexColor
 from reportlab.lib.utils import ImageReader
 
 ROOT = Path(__file__).resolve().parent.parent
-PROJECT_ROOT = Path(os.environ.get('EFT_PROYECTO_DIR', str(ROOT.parent / 'semana 9'))).resolve()
+PROJECT_ROOT = Path(os.environ.get('EFT_PROYECTO_DIR', str(ROOT))).resolve()
 EVIDENCE_ROOT = PROJECT_ROOT / 'evidencias'
 summary = json.loads((EVIDENCE_ROOT / 'resumen.json').read_text())
 if not summary['ok']:

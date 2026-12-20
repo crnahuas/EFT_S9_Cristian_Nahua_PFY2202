@@ -231,7 +231,7 @@ body{font:16px/1.6 system-ui;max-width:1150px;margin:40px auto;padding:0 20px;co
     .map(([key, value]) => `<tr><td>${key}</td><td>${value.pct}%</td></tr>`)
     .join(
       "",
-    )}</tbody></table><h2 id="unitarias">Pruebas Jest y RTL</h2><p><a href="jest-resultados.json">Resultados originales de Jest</a> · Documentación de escenarios: material de apoyo, docs/PRUEBAS.md</p>${unitTests}
+    )}</tbody></table><h2 id="unitarias">Pruebas Jest y RTL</h2><p><a href="jest-resultados.json">Resultados originales de Jest</a> · <a href="../docs/PRUEBAS.md">Documentación de escenarios</a></p>${unitTests}
 <h2 id="cypress">Recorridos Cypress</h2><div class="table-scroll"><table><thead><tr><th>Entorno</th><th>Comportamiento esperado</th><th>Resultado</th></tr></thead><tbody>${tests.join("")}</tbody></table></div><p><a href="cypress/resultados.json">Resultados originales de Cypress</a> · <a href="cypress/servidores.txt">Salida de los servidores</a></p>
 <h2 id="navegadores">Revisión complementaria de navegadores</h2>${extra}
 <h2 id="capturas">Capturas de Cypress: aplicación y runner</h2><p>Capturas originales tomadas durante las pruebas. Las imágenes móviles mantienen su ancho y proporción.</p>${screenshots.join("")}

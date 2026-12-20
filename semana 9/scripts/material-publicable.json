@@ -4,6 +4,5 @@
   "docs/INTEGRACION.md",
   "docs/PRUEBAS.md",
   "docs/RECURSOS.md",
-  "docs/PORTADAS.json",
-  "scripts/generar-documento.py"
+  "docs/PORTADAS.json"
 ]

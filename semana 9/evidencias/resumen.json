@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-20T22:27:10.377Z",
+  "date": "2026-12-20T23:08:43.485Z",
   "timezone": "America/Santiago",
   "ok": true,
   "checks": [
@@ -114,8 +114,8 @@
     }
   ],
   "playwright": {
-    "startTime": "2026-12-20T02:46:09.201Z",
-    "duration": 14478.903,
+    "startTime": "2026-12-20T23:09:08.849Z",
+    "duration": 29896.200999999997,
     "expected": 12,
     "skipped": 0,
     "unexpected": 0,

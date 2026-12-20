@@ -11,18 +11,18 @@ transforming...
 ✓ 382 modules transformed.
 rendering chunks...
 computing gzip size...
-../semana 9 - material de apoyo/dist/index.html                       0.71 kB │ gzip:   0.41 kB
-../semana 9 - material de apoyo/dist/assets/dm-sans-0-CB7WfZ8W.ttf   48.28 kB
-../semana 9 - material de apoyo/dist/assets/index-DIBZYu5Y.css       31.77 kB │ gzip:   7.92 kB
-../semana 9 - material de apoyo/dist/assets/index-GI_hW9q4.js       318.83 kB │ gzip:  99.77 kB │ map: 1,637.53 kB
-../semana 9 - material de apoyo/dist/assets/browser-DkibvVjh.js     586.07 kB │ gzip: 201.24 kB │ map: 1,882.96 kB
+dist/index.html                       0.71 kB │ gzip:   0.41 kB
+dist/assets/dm-sans-0-CB7WfZ8W.ttf   48.28 kB
+dist/assets/index-DIBZYu5Y.css       31.77 kB │ gzip:   7.92 kB
+dist/assets/index-GI_hW9q4.js       318.83 kB │ gzip:  99.77 kB │ map: 1,636.86 kB
+dist/assets/browser-DkibvVjh.js     586.07 kB │ gzip: 201.24 kB │ map: 1,880.72 kB
 
 [plugin builtin:vite-reporter] 
 (!) Some chunks are larger than 500 kB after minification. Consider:
 - Using dynamic import() to code-split the application
 - Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
 - Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
-✓ built in 470ms
+✓ built in 258ms
 
 ================================================================================
 
@@ -49,10 +49,10 @@ Read more about supported browsers: https://on.cypress.io/launching-browsers
 
 
   Producción sin simulaciones de error
-    ✓ 09 consulta REST y GraphQL ignora escenarios y admite recargas (1030ms)
+    ✓ 09 consulta REST y GraphQL ignora escenarios y admite recargas (828ms)
 
 
-  1 passing (3s)
+  1 passing (2s)
 
 
   (Results)
@@ -65,7 +65,7 @@ Read more about supported browsers: https://on.cypress.io/launching-browsers
   │ Skipped:      0                                                                                │
   │ Screenshots:  2                                                                                │
   │ Video:        false                                                                            │
-  │ Duration:     2 seconds                                                                        │
+  │ Duration:     1 second                                                                         │
   │ Spec Ran:     produccion.cy.js                                                                 │
   └────────────────────────────────────────────────────────────────────────────────────────────────┘
 
@@ -86,17 +86,17 @@ Read more about supported browsers: https://on.cypress.io/launching-browsers
 
 
   Lecturas para Todos: consultas completas
-    ✓ 01 entra sin login y elige un género desde el inicio (1113ms)
-    ✓ 02 filtra busca recupera resultados y conserva filtros al volver (1442ms)
-    ✓ 03 conecta libro prestatario historial y disponibilidad coherente (1145ms)
-    ✓ 04 busca personas y distingue préstamo vencido y ausencia de préstamos (1161ms)
-    ✓ 05 recupera REST y GraphQL después de errores visibles (806ms)
-    ✓ 06 informa carga catálogo vacío y recursos inexistentes (1892ms)
-    ✓ 07 recorre la consulta en móvil con menú accesible y sin desbordamiento (787ms)
-    ✓ 08 explica la consulta y permite seguir cada paso (458ms)
+    ✓ 01 entra sin login y elige un género desde el inicio (723ms)
+    ✓ 02 filtra busca recupera resultados y conserva filtros al volver (1288ms)
+    ✓ 03 conecta libro prestatario historial y disponibilidad coherente (892ms)
+    ✓ 04 busca personas y distingue préstamo vencido y ausencia de préstamos (1015ms)
+    ✓ 05 recupera REST y GraphQL después de errores visibles (536ms)
+    ✓ 06 informa carga catálogo vacío y recursos inexistentes (1564ms)
+    ✓ 07 recorre la consulta en móvil con menú accesible y sin desbordamiento (722ms)
+    ✓ 08 explica la consulta y permite seguir cada paso (386ms)
 
 
-  8 passing (17s)
+  8 passing (13s)
 
 
   (Results)
@@ -109,7 +109,7 @@ Read more about supported browsers: https://on.cypress.io/launching-browsers
   │ Skipped:      0                                                                                │
   │ Screenshots:  16                                                                               │
   │ Video:        false                                                                            │
-  │ Duration:     17 seconds                                                                       │
+  │ Duration:     13 seconds                                                                       │
   │ Spec Ran:     recorridos.cy.js                                                                 │
   └────────────────────────────────────────────────────────────────────────────────────────────────┘
 
@@ -180,9 +180,9 @@ Lines        : 82.26% ( 348/423 )
 
        Spec                                              Tests  Passing  Failing  Pending  Skipped  
   ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
-  │ ✔  produccion.cy.js                         00:02        1        1        -        -        - │
+  │ ✔  produccion.cy.js                         00:01        1        1        -        -        - │
   ├────────────────────────────────────────────────────────────────────────────────────────────────┤
-  │ ✔  recorridos.cy.js                         00:17        8        8        -        -        - │
+  │ ✔  recorridos.cy.js                         00:13        8        8        -        -        - │
   └────────────────────────────────────────────────────────────────────────────────────────────────┘
-    ✔  All specs passed!                        00:19        9        9        -        -        -  
+    ✔  All specs passed!                        00:15        9        9        -        -        -  
 

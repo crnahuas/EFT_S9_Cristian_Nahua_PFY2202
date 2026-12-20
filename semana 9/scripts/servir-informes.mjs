@@ -4,7 +4,7 @@ const server = await createServer({
   configFile: false,
   clearScreen: false,
   root: paths.PROJECT_ROOT,
-  cacheDir: `${paths.SUPPORT_ROOT}/tmp/vite-informes`,
+  cacheDir: `${paths.PROJECT_ROOT}/tmp/vite-informes`,
   optimizeDeps: { noDiscovery: true },
   server: {
     host: "127.0.0.1",

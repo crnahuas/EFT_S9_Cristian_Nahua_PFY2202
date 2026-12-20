@@ -18,121 +18,121 @@
           "passes": 8,
           "pending": 0,
           "failures": 0,
-          "start": "2026-12-20T22:26:52.957Z",
-          "end": "2026-12-20T22:27:10.166Z",
-          "duration": 17209
+          "start": "2026-12-20T23:08:29.843Z",
+          "end": "2026-12-20T23:08:43.338Z",
+          "duration": 13495
         },
         "screenshots": [
           {
             "height": 7355,
             "name": "01-entra-sin-login-y-elige-un-género-desde-el-inicio-aplicacion",
             "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 9/evidencias/cypress/capturas/recorridos.cy.js/01-entra-sin-login-y-elige-un-género-desde-el-inicio-aplicacion.png",
-            "takenAt": "2026-12-20T22:26:54.787Z",
+            "takenAt": "2026-12-20T23:08:31.060Z",
             "width": 1280
           },
           {
             "height": 720,
             "name": "01-entra-sin-login-y-elige-un-género-desde-el-inicio-runner",
             "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 9/evidencias/cypress/capturas/recorridos.cy.js/01-entra-sin-login-y-elige-un-género-desde-el-inicio-runner.png",
-            "takenAt": "2026-12-20T22:26:55.792Z",
+            "takenAt": "2026-12-20T23:08:31.864Z",
             "width": 1280
           },
           {
             "height": 7355,
             "name": "02-filtra-busca-recupera-resultados-y-conserva-filtros-al-volver-aplicacion",
             "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 9/evidencias/cypress/capturas/recorridos.cy.js/02-filtra-busca-recupera-resultados-y-conserva-filtros-al-volver-aplicacion.png",
-            "takenAt": "2026-12-20T22:26:58.116Z",
+            "takenAt": "2026-12-20T23:08:33.740Z",
             "width": 1280
           },
           {
             "height": 720,
             "name": "02-filtra-busca-recupera-resultados-y-conserva-filtros-al-volver-runner",
             "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 9/evidencias/cypress/capturas/recorridos.cy.js/02-filtra-busca-recupera-resultados-y-conserva-filtros-al-volver-runner.png",
-            "takenAt": "2026-12-20T22:26:59.077Z",
+            "takenAt": "2026-12-20T23:08:34.529Z",
             "width": 1280
           },
           {
             "height": 1551,
             "name": "03-conecta-libro-prestatario-historial-y-disponibilidad-coherente-aplicacion",
             "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 9/evidencias/cypress/capturas/recorridos.cy.js/03-conecta-libro-prestatario-historial-y-disponibilidad-coherente-aplicacion.png",
-            "takenAt": "2026-12-20T22:27:00.549Z",
+            "takenAt": "2026-12-20T23:08:35.648Z",
             "width": 1280
           },
           {
             "height": 720,
             "name": "03-conecta-libro-prestatario-historial-y-disponibilidad-coherente-runner",
             "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 9/evidencias/cypress/capturas/recorridos.cy.js/03-conecta-libro-prestatario-historial-y-disponibilidad-coherente-runner.png",
-            "takenAt": "2026-12-20T22:27:00.783Z",
+            "takenAt": "2026-12-20T23:08:35.837Z",
             "width": 1280
           },
           {
             "height": 1675,
             "name": "04-busca-personas-y-distingue-préstamo-vencido-y-ausencia-de-préstamos-aplicacion",
             "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 9/evidencias/cypress/capturas/recorridos.cy.js/04-busca-personas-y-distingue-préstamo-vencido-y-ausencia-de-préstamos-aplicacion.png",
-            "takenAt": "2026-12-20T22:27:02.251Z",
+            "takenAt": "2026-12-20T23:08:37.073Z",
             "width": 1280
           },
           {
             "height": 720,
             "name": "04-busca-personas-y-distingue-préstamo-vencido-y-ausencia-de-préstamos-runner",
             "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 9/evidencias/cypress/capturas/recorridos.cy.js/04-busca-personas-y-distingue-préstamo-vencido-y-ausencia-de-préstamos-runner.png",
-            "takenAt": "2026-12-20T22:27:02.516Z",
+            "takenAt": "2026-12-20T23:08:37.269Z",
             "width": 1280
           },
           {
             "height": 1522,
             "name": "05-recupera-REST-y-GraphQL-después-de-errores-visibles-aplicacion",
             "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 9/evidencias/cypress/capturas/recorridos.cy.js/05-recupera-REST-y-GraphQL-después-de-errores-visibles-aplicacion.png",
-            "takenAt": "2026-12-20T22:27:03.611Z",
+            "takenAt": "2026-12-20T23:08:38.028Z",
             "width": 1280
           },
           {
             "height": 720,
             "name": "05-recupera-REST-y-GraphQL-después-de-errores-visibles-runner",
             "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 9/evidencias/cypress/capturas/recorridos.cy.js/05-recupera-REST-y-GraphQL-después-de-errores-visibles-runner.png",
-            "takenAt": "2026-12-20T22:27:03.871Z",
+            "takenAt": "2026-12-20T23:08:38.210Z",
             "width": 1280
           },
           {
             "height": 2591,
             "name": "06-informa-carga-catálogo-vacío-y-recursos-inexistentes-aplicacion",
             "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 9/evidencias/cypress/capturas/recorridos.cy.js/06-informa-carga-catálogo-vacío-y-recursos-inexistentes-aplicacion.png",
-            "takenAt": "2026-12-20T22:27:06.203Z",
+            "takenAt": "2026-12-20T23:08:40.070Z",
             "width": 1280
           },
           {
             "height": 720,
             "name": "06-informa-carga-catálogo-vacío-y-recursos-inexistentes-runner",
             "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 9/evidencias/cypress/capturas/recorridos.cy.js/06-informa-carga-catálogo-vacío-y-recursos-inexistentes-runner.png",
-            "takenAt": "2026-12-20T22:27:06.580Z",
+            "takenAt": "2026-12-20T23:08:40.372Z",
             "width": 1280
           },
           {
             "height": 1950,
             "name": "07-recorre-la-consulta-en-móvil-con-menú-accesible-y-sin-desbordamiento-aplicacion",
             "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 9/evidencias/cypress/capturas/recorridos.cy.js/07-recorre-la-consulta-en-móvil-con-menú-accesible-y-sin-desbordamiento-aplicacion.png",
-            "takenAt": "2026-12-20T22:27:07.661Z",
+            "takenAt": "2026-12-20T23:08:41.321Z",
             "width": 390
           },
           {
             "height": 720,
             "name": "07-recorre-la-consulta-en-móvil-con-menú-accesible-y-sin-desbordamiento-runner",
             "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 9/evidencias/cypress/capturas/recorridos.cy.js/07-recorre-la-consulta-en-móvil-con-menú-accesible-y-sin-desbordamiento-runner.png",
-            "takenAt": "2026-12-20T22:27:07.828Z",
+            "takenAt": "2026-12-20T23:08:41.435Z",
             "width": 1280
           },
           {
             "height": 7355,
             "name": "08-explica-la-consulta-y-permite-seguir-cada-paso-aplicacion",
             "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 9/evidencias/cypress/capturas/recorridos.cy.js/08-explica-la-consulta-y-permite-seguir-cada-paso-aplicacion.png",
-            "takenAt": "2026-12-20T22:27:09.078Z",
+            "takenAt": "2026-12-20T23:08:42.380Z",
             "width": 1280
           },
           {
             "height": 720,
             "name": "08-explica-la-consulta-y-permite-seguir-cada-paso-runner",
             "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 9/evidencias/cypress/capturas/recorridos.cy.js/08-explica-la-consulta-y-permite-seguir-cada-paso-runner.png",
-            "takenAt": "2026-12-20T22:27:10.014Z",
+            "takenAt": "2026-12-20T23:08:43.221Z",
             "width": 1280
           }
         ],
@@ -144,13 +144,13 @@
           "relative": "cypress/e2e/recorridos.cy.js"
         },
         "stats": {
-          "duration": 17211,
-          "endedAt": "2026-12-20T22:27:10.164Z",
+          "duration": 13497,
+          "endedAt": "2026-12-20T23:08:43.337Z",
           "failures": 0,
           "passes": 8,
           "pending": 0,
           "skipped": 0,
-          "startedAt": "2026-12-20T22:26:52.953Z",
+          "startedAt": "2026-12-20T23:08:29.840Z",
           "suites": 1,
           "tests": 8
         },
@@ -162,7 +162,7 @@
               }
             ],
             "displayError": null,
-            "duration": 3027,
+            "duration": 2147,
             "state": "passed",
             "title": [
               "Lecturas para Todos: consultas completas",
@@ -176,7 +176,7 @@
               }
             ],
             "displayError": null,
-            "duration": 3269,
+            "duration": 2649,
             "state": "passed",
             "title": [
               "Lecturas para Todos: consultas completas",
@@ -190,7 +190,7 @@
               }
             ],
             "displayError": null,
-            "duration": 1679,
+            "duration": 1307,
             "state": "passed",
             "title": [
               "Lecturas para Todos: consultas completas",
@@ -204,7 +204,7 @@
               }
             ],
             "displayError": null,
-            "duration": 1706,
+            "duration": 1421,
             "state": "passed",
             "title": [
               "Lecturas para Todos: consultas completas",
@@ -218,7 +218,7 @@
               }
             ],
             "displayError": null,
-            "duration": 1368,
+            "duration": 946,
             "state": "passed",
             "title": [
               "Lecturas para Todos: consultas completas",
@@ -232,7 +232,7 @@
               }
             ],
             "displayError": null,
-            "duration": 2714,
+            "duration": 2163,
             "state": "passed",
             "title": [
               "Lecturas para Todos: consultas completas",
@@ -246,7 +246,7 @@
               }
             ],
             "displayError": null,
-            "duration": 1210,
+            "duration": 1045,
             "state": "passed",
             "title": [
               "Lecturas para Todos: consultas completas",
@@ -260,7 +260,7 @@
               }
             ],
             "displayError": null,
-            "duration": 2189,
+            "duration": 1792,
             "state": "passed",
             "title": [
               "Lecturas para Todos: consultas completas",
@@ -291,23 +291,23 @@
           "passes": 1,
           "pending": 0,
           "failures": 0,
-          "start": "2026-12-20T22:26:49.264Z",
-          "end": "2026-12-20T22:26:51.968Z",
-          "duration": 2704
+          "start": "2026-12-20T23:08:27.452Z",
+          "end": "2026-12-20T23:08:29.249Z",
+          "duration": 1797
         },
         "screenshots": [
           {
             "height": 1880,
             "name": "09-consulta-REST-y-GraphQL-ignora-escenarios-y-admite-recargas-aplicacion",
             "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 9/evidencias/cypress/capturas/produccion.cy.js/09-consulta-REST-y-GraphQL-ignora-escenarios-y-admite-recargas-aplicacion.png",
-            "takenAt": "2026-12-20T22:26:51.476Z",
+            "takenAt": "2026-12-20T23:08:28.919Z",
             "width": 1280
           },
           {
             "height": 720,
             "name": "09-consulta-REST-y-GraphQL-ignora-escenarios-y-admite-recargas-runner",
             "path": "/Users/cristian/Documents/Duoc IX Periodo /Desarrollo Frontend/semana 9/evidencias/cypress/capturas/produccion.cy.js/09-consulta-REST-y-GraphQL-ignora-escenarios-y-admite-recargas-runner.png",
-            "takenAt": "2026-12-20T22:26:51.789Z",
+            "takenAt": "2026-12-20T23:08:29.141Z",
             "width": 1280
           }
         ],
@@ -319,13 +319,13 @@
           "relative": "cypress/e2e/produccion.cy.js"
         },
         "stats": {
-          "duration": 2682,
-          "endedAt": "2026-12-20T22:26:51.942Z",
+          "duration": 1798,
+          "endedAt": "2026-12-20T23:08:29.248Z",
           "failures": 0,
           "passes": 1,
           "pending": 0,
           "skipped": 0,
-          "startedAt": "2026-12-20T22:26:49.260Z",
+          "startedAt": "2026-12-20T23:08:27.450Z",
           "suites": 1,
           "tests": 1
         },
@@ -337,7 +337,7 @@
               }
             ],
             "displayError": null,
-            "duration": 1775,
+            "duration": 1340,
             "state": "passed",
             "title": [
               "Producción sin simulaciones de error",

@@ -45,6 +45,6 @@ All files          |   99.19 |    98.84 |   98.33 |   99.56 |
 Test Suites: 5 passed, 5 total
 Tests:       59 passed, 59 total
 Snapshots:   0 total
-Time:        8.712 s
+Time:        7.882 s, estimated 9 s
 Ran all test suites.
 Test results written to: evidencias/jest-resultados.json

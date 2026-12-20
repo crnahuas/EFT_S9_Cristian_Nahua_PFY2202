@@ -13,8 +13,8 @@ import {
 import { createHash } from "node:crypto";
 import path from "node:path";
 import paths from "./rutas.cjs";
-const { PROJECT_ROOT, SUPPORT_ROOT, EVIDENCE_DIR, DELIVERY_DIR } = paths;
-const supportContent = JSON.parse(
+const { PROJECT_ROOT, EVIDENCE_DIR, DELIVERY_DIR } = paths;
+const projectContent = JSON.parse(
   await readFile(
     path.join(PROJECT_ROOT, "scripts/material-publicable.json"),
     "utf8",
@@ -27,14 +27,11 @@ if (!summary.ok)
   throw new Error("Regenera evidencias correctas antes de empaquetar.");
 await stat(path.join(EVIDENCE_DIR, "Cristian_Nahuas_PFY2202_EFT_Capturas.pdf"));
 await mkdir(DELIVERY_DIR, { recursive: true });
-await mkdir(path.join(SUPPORT_ROOT, "tmp"), { recursive: true });
-const stage = await mkdtemp(path.join(SUPPORT_ROOT, "tmp", "entrega-"));
-const projectName = path.basename(PROJECT_ROOT);
-const supportName = path.basename(SUPPORT_ROOT);
+await mkdir(path.join(PROJECT_ROOT, "tmp"), { recursive: true });
+const stage = await mkdtemp(path.join(PROJECT_ROOT, "tmp", "entrega-"));
+const projectName = "EFT_S9_Cristian_Nahua_PFY2202";
 const project = path.join(stage, projectName);
-const support = path.join(stage, supportName);
 await mkdir(project);
-await mkdir(support);
 const allowed = (source) =>
   ![".DS_Store", "__pycache__", "modernize"].includes(path.basename(source));
 const target = path.join(
@@ -52,13 +49,24 @@ try {
     "evidencias",
     "coverage",
     "coverage-e2e",
-    ".vscode",
-    ".github",
   ])
     await cp(path.join(PROJECT_ROOT, dir), path.join(project, dir), {
       recursive: true,
       filter: allowed,
     });
+  for (const dir of [".vscode", ".github"]) {
+    const source = path.join(PROJECT_ROOT, dir);
+    try {
+      await stat(source);
+    } catch (error) {
+      if (error.code === "ENOENT") continue;
+      throw error;
+    }
+    await cp(source, path.join(project, dir), {
+      recursive: true,
+      filter: allowed,
+    });
+  }
   for (const entry of await readdir(PROJECT_ROOT, { withFileTypes: true }))
     if (
       entry.isFile() &&
@@ -68,14 +76,14 @@ try {
         path.join(PROJECT_ROOT, entry.name),
         path.join(project, entry.name),
       );
-  for (const name of supportContent) {
-    await mkdir(path.dirname(path.join(support, name)), { recursive: true });
-    await cp(path.join(SUPPORT_ROOT, name), path.join(support, name), {
+  for (const name of projectContent) {
+    await mkdir(path.dirname(path.join(project, name)), { recursive: true });
+    await cp(path.join(PROJECT_ROOT, name), path.join(project, name), {
       filter: allowed,
     });
   }
   await rm(temporary, { force: true });
-  const archive = spawn("zip", ["-qr", temporary, projectName, supportName], {
+  const archive = spawn("zip", ["-qr", temporary, projectName], {
     cwd: stage,
     stdio: "inherit",
   });
@@ -90,7 +98,7 @@ try {
   const hash = createHash("sha256").update(data).digest("hex");
   await writeFile(`${target}.sha256`, `${hash}  ${path.basename(target)}\n`);
   console.log(
-    `Preparado: ${target} (${(data.length / 1024 / 1024).toFixed(1)} MB; proyecto y material de apoyo separados)`,
+    `Preparado: ${target} (${(data.length / 1024 / 1024).toFixed(1)} MB; proyecto y evidencias)`,
   );
 } finally {
   await rm(stage, { recursive: true, force: true });

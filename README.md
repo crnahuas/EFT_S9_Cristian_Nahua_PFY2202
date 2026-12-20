@@ -29,24 +29,21 @@ React, React Router, React Redux y Tailwind forman la interfaz. MSW responde a l
 .
 ├── README.md
 ├── .github/workflows/verify.yml
-├── semana 9/
-│   ├── src/                 # Aplicación React
-│   ├── public/              # Portadas, fuentes y Service Worker
-│   ├── tests/               # Jest, RTL y revisión con Playwright
-│   ├── cypress/             # Recorridos completos
-│   ├── scripts/             # Verificación, informes y empaquetado
-│   ├── evidencias/          # Resultados, capturas y PDF
-│   ├── coverage/            # Cobertura de Jest
-│   ├── coverage-e2e/        # Cobertura de Cypress
-│   └── package.json
-└── semana 9 - material de apoyo/
-    ├── README.md
+└── semana 9/
+    ├── src/                 # Aplicación React
+    ├── public/              # Portadas, fuentes y Service Worker
+    ├── tests/               # Jest, RTL y revisión con Playwright
+    ├── cypress/             # Recorridos completos
+    ├── scripts/             # Verificación, informes y PDF
     ├── docs/                # Arquitectura, pruebas y recursos
-    ├── scripts/             # Generador del PDF de evidencias
-    └── requirements-docs.txt
+    ├── evidencias/          # Resultados, capturas y PDF
+    ├── coverage/            # Cobertura de Jest
+    ├── coverage-e2e/        # Cobertura de Cypress
+    ├── requirements-docs.txt
+    └── package.json
 ```
 
-Mantén las dos carpetas al mismo nivel. Los comandos npm se ejecutan dentro de `semana 9/`. La compilación se genera en `semana 9 - material de apoyo/dist/`.
+Todos los archivos del proyecto están dentro de `semana 9/`. La compilación se genera en `semana 9/dist/`.
 
 ## Pruebas y evidencias
 
@@ -84,9 +81,9 @@ GitHub Actions ejecuta las verificaciones y conserva sus informes como artefacto
 
 ## Documentación
 
-- [Guía completa](<semana 9 - material de apoyo/README.md>)
-- [Arquitectura e integraciones](<semana 9 - material de apoyo/docs/INTEGRACION.md>)
-- [Pruebas](<semana 9 - material de apoyo/docs/PRUEBAS.md>)
-- [Fuentes de portadas y recursos](<semana 9 - material de apoyo/docs/RECURSOS.md>)
+- [Guía completa](<semana 9/README.md>)
+- [Arquitectura e integraciones](<semana 9/docs/INTEGRACION.md>)
+- [Pruebas](<semana 9/docs/PRUEBAS.md>)
+- [Fuentes de portadas y recursos](<semana 9/docs/RECURSOS.md>)
 
 Las evidencias forman parte del proyecto. Se incluyen también los diagnósticos anteriores, separados de los resultados vigentes. Las dependencias, cachés, entornos Python, compilaciones y temporales se generan localmente y no se versionan.

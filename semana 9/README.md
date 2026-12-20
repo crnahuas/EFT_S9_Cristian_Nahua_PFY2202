@@ -3,9 +3,9 @@
 **Aplicación publicada:** [Abrir la biblioteca](https://crnahuas.github.io/EFT_S9_Cristian_Nahua_PFY2202/)  
 **Repositorio público:** [EFT_S9_Cristian_Nahua_PFY2202](https://github.com/crnahuas/EFT_S9_Cristian_Nahua_PFY2202)
 
-La carpeta hermana `semana 9/` contiene la aplicación, las pruebas, `evidencias/`, `coverage/`, `coverage-e2e/` y `test-results/`. Las evidencias forman parte del proyecto, incluidos registros, capturas e informe PDF. Esta carpeta `semana 9 - material de apoyo/` contiene la documentación técnica y las herramientas que generan el PDF de evidencias. Los comandos `npm` de esta guía se ejecutan desde `semana 9/`. Las rutas `src/`, `public/`, `tests/` y `scripts/*.mjs` corresponden a esa carpeta del proyecto.
+Esta carpeta contiene la aplicación, sus pruebas, documentación técnica y evidencias. Ejecuta los comandos npm desde aquí.
 
-La distribución conserva las dos carpetas al mismo nivel. `scripts/rutas.cjs` centraliza las salidas y admite una ubicación alternativa mediante `EFT_APOYO_DIR`. Para consultar los informes, ejecuta `npm run informes` desde el proyecto y abre `http://127.0.0.1:4188/evidencias/informe.html`.
+`scripts/rutas.cjs` centraliza las salidas dentro del proyecto. Para consultar los informes, ejecuta `npm run informes` y abre `http://127.0.0.1:4188/evidencias/informe.html`.
 
 Biblioteca de consulta desarrollada por Cristián Nahuas. Permite descubrir libros, consultar copias disponibles y prestadas, conocer a sus prestatarios y revisar los préstamos de cada usuario con sus fechas.
 
@@ -13,7 +13,7 @@ La interfaz utiliza fondo crema, verde profundo y títulos serif. La búsqueda, 
 
 ## Ejecutar
 
-Requiere Node.js 24 y npm. Desde la carpeta del proyecto `semana 9/`:
+Requiere Node.js 24 y npm. Desde esta carpeta:
 
 ```bash
 npm ci
@@ -74,7 +74,7 @@ El comando verifica Prettier, ejecuta ESLint sin advertencias, Jest/RTL con cobe
 
 Jest exige al menos **90%** en sentencias, ramas, funciones y líneas. Cypress mide **cobertura de código E2E por separado**, con instrumentación Istanbul sobre los JS y JSX de `src/`, y exige **más del 50% en las cuatro métricas**. Los casos deben pasar sin omisiones ni pendientes. La cobertura E2E de desarrollo no se mezcla con Jest; la prueba de producción utiliza la compilación normal, sin instrumentación.
 
-Abre [el informe verificable](<../semana 9/evidencias/informe.html>), [el resumen JSON](<../semana 9/evidencias/resumen.json>), [la cobertura Jest](<../semana 9/coverage/index.html>) y [la cobertura E2E](<../semana 9/coverage-e2e/index.html>). Los porcentajes reales y las fechas provienen de la ejecución, no se fijan manualmente en esta guía. [Pruebas](docs/PRUEBAS.md) incluye los escenarios y la matriz funcional.
+Abre [el informe verificable](evidencias/informe.html), [el resumen JSON](evidencias/resumen.json), [la cobertura Jest](coverage/index.html) y [la cobertura E2E](coverage-e2e/index.html). Los porcentajes reales y las fechas provienen de la ejecución, no se fijan manualmente en esta guía. [Pruebas](docs/PRUEBAS.md) incluye los escenarios y la matriz funcional.
 
 Para la revisión complementaria:
 
@@ -103,20 +103,20 @@ Genera capturas y resultados en `evidencias/`. Para abrir Cypress de forma inter
 
 ## Compilar
 
-Desde `semana 9/`:
+Desde esta carpeta:
 
 ```bash
 npm run build
 npm run preview
 ```
 
-La compilación se guarda en `semana 9 - material de apoyo/dist/`. La vista previa está en `http://127.0.0.1:4189/`. Para la ruta del sitio publicado, el parámetro de Vite es `--base /EFT_S9_Cristian_Nahua_PFY2202/`.
+La compilación se guarda en `dist/`. La vista previa está en `http://127.0.0.1:4189/`. Para la ruta del sitio publicado, el parámetro de Vite es `--base /EFT_S9_Cristian_Nahua_PFY2202/`.
 
 ## Documento de evidencias
 
-El [PDF de evidencias](<../semana 9/evidencias/Cristian_Nahuas_PFY2202_EFT_Capturas.pdf>) reúne capturas del sistema y las mediciones de las pruebas. Se genera desde `evidencias/resumen.json` y las imágenes de `evidencias/capturas/`.
+El [PDF de evidencias](evidencias/Cristian_Nahuas_PFY2202_EFT_Capturas.pdf) reúne capturas del sistema y las mediciones de las pruebas. Se genera desde `evidencias/resumen.json` y las imágenes de `evidencias/capturas/`.
 
-Para regenerarlo desde esta carpeta de documentación:
+Para regenerarlo desde la raíz del proyecto:
 
 ```bash
 python3 -m venv .venv

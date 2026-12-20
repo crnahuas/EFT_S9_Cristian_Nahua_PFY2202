@@ -1,6 +1,6 @@
 # Pruebas automatizadas
 
-**Ubicación de archivos:** las rutas de código corresponden a la carpeta hermana `semana 9/`; la documentación auxiliar está en `semana 9 - material de apoyo/` y los resultados de pruebas y evidencias están dentro del proyecto. Los comandos `npm` se ejecutan desde el proyecto. Los informes se abren con `npm run informes` en `http://127.0.0.1:4188/evidencias/informe.html`.
+**Ubicación de archivos:** las rutas corresponden a la raíz del proyecto. La documentación está en `docs/` y los resultados de pruebas en `evidencias/`. Los informes se abren con `npm run informes` en `http://127.0.0.1:4188/evidencias/informe.html`.
 
 Ejecuta `npm run evidencias` para formato, lint, Jest/RTL, compilación y Cypress. El informe principal conserva resultados, fechas, logs y capturas. No se importan datos mock directamente en las páginas para evitar las llamadas HTTP.
 
