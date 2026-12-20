@@ -11,7 +11,7 @@ El código permanece en `semana 9/`. Los documentos auxiliares y guiones están 
 
 ## Resultado de la revisión
 
-**Web publicada:** [Lecturas para Todos](https://crnahuas.github.io/EFT_S9_Cristian_Nahuas/). **Repositorio:** [EFT_S9_Cristian_Nahuas](https://github.com/crnahuas/EFT_S9_Cristian_Nahuas).
+**Web publicada:** [Lecturas para Todos](https://crnahuas.github.io/EFT_S9_Cristian_Nahua_PFY2202/). **Repositorio:** [EFT_S9_Cristian_Nahua_PFY2202](https://github.com/crnahuas/EFT_S9_Cristian_Nahua_PFY2202).
 
 El guion cubre los ocho criterios de la pauta. Se corrigieron omisiones de demostración y el orden de actualización de entregables. No se detectó una función del caso que deba añadirse a la aplicación para realizar este recorrido.
 
@@ -88,7 +88,7 @@ La tabla indica dónde se demuestra cada criterio; no asigna puntajes ni una cal
 
 - [ ] Revisar en AVA el instructivo de Kaltura y cualquier indicación adicional de duración o formato del video. No se recibió ese instructivo en los archivos revisados.
 - [ ] Confirmar con el docente el nombre y formato final de entrega: el material mezcla EFT de semana 9 con un HTML llamado Semana1.
-- [x] Repositorio público publicado: [EFT_S9_Cristian_Nahuas](https://github.com/crnahuas/EFT_S9_Cristian_Nahuas).
+- [x] Repositorio público publicado: [EFT_S9_Cristian_Nahua_PFY2202](https://github.com/crnahuas/EFT_S9_Cristian_Nahua_PFY2202).
 - [x] Comprobar sin autenticación el acceso público al código, recursos, pruebas, documentación, `package.json` y `package-lock.json`.
 - [ ] Hacer un ensayo cronometrado con los cambios de pantalla y la búsqueda de fragmentos de código. Ajustar el tiempo a cualquier instrucción adicional del curso.
 - [ ] Probar unos segundos de captura de voz y pantalla en Kaltura; comprobar volumen y legibilidad de navegador, editor y terminal.

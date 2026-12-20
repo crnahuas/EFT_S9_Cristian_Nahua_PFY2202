@@ -1,7 +1,7 @@
 # Lecturas para Todos
 
-**Aplicación publicada:** [Abrir la biblioteca](https://crnahuas.github.io/EFT_S9_Cristian_Nahuas/)  
-**Repositorio público:** [EFT_S9_Cristian_Nahuas](https://github.com/crnahuas/EFT_S9_Cristian_Nahuas)
+**Aplicación publicada:** [Abrir la biblioteca](https://crnahuas.github.io/EFT_S9_Cristian_Nahua_PFY2202/)  
+**Repositorio público:** [EFT_S9_Cristian_Nahua_PFY2202](https://github.com/crnahuas/EFT_S9_Cristian_Nahua_PFY2202)
 
 La carpeta hermana `semana 9/` contiene la aplicación, las pruebas, `evidencias/`, `coverage/`, `coverage-e2e/` y `test-results/`. Las evidencias forman parte del proyecto, incluidos registros, capturas e informe PDF. Esta carpeta `semana 9 - material de apoyo/` conserva guiones, documentación auxiliar, compilación, entregables y archivo de temporales. Los comandos `npm` de esta guía se ejecutan desde `semana 9/`. Las rutas `src/`, `public/`, `tests/` y `scripts/*.mjs` corresponden a esa carpeta del proyecto.
 

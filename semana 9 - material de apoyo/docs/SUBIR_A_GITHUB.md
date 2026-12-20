@@ -1,12 +1,12 @@
 # Subir Lecturas para Todos a GitHub
 
-**Publicado:** [EFT_S9_Cristian_Nahuas](https://github.com/crnahuas/EFT_S9_Cristian_Nahuas). **Aplicación:** [GitHub Pages](https://crnahuas.github.io/EFT_S9_Cristian_Nahuas/). `main` conserva el código y las evidencias; `gh-pages` contiene la compilación publicada.
+**Publicado:** [EFT_S9_Cristian_Nahua_PFY2202](https://github.com/crnahuas/EFT_S9_Cristian_Nahua_PFY2202). **Aplicación:** [GitHub Pages](https://crnahuas.github.io/EFT_S9_Cristian_Nahua_PFY2202/). `main` conserva el código y las evidencias; `gh-pages` contiene la compilación publicada.
 
 La copia preparada está en `entrega/lecturas-para-todos-eft-github/`, dentro del material de apoyo. Contiene código, documentación y evidencias. Conserva las dos carpetas al mismo nivel y tiene un README y un workflow en la raíz.
 
 ## Publicar la copia preparada
 
-1. En GitHub crea un repositorio **público**. El nombre de esta entrega es `EFT_S9_Cristian_Nahuas`. Déjalo vacío: el README y los archivos iniciales ya están preparados localmente.
+1. En GitHub crea un repositorio **público**. El nombre de esta entrega es `EFT_S9_Cristian_Nahua_PFY2202`. Déjalo vacío: el README y los archivos iniciales ya están preparados localmente.
 2. Abre esta carpeta en tu editor o cliente Git:
 
    ```text

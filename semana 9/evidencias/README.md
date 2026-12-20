@@ -15,4 +15,4 @@ El [informe HTML](informe.html) reúne Prettier, ESLint, Jest/RTL, Cypress, las 
 
 La cobertura Jest está en ../coverage y la cobertura E2E en ../coverage-e2e. No se suman entre sí. El documento adicional de capturas se encuentra en esta carpeta: `Cristian_Nahuas_PFY2202_EFT_Capturas.pdf`. Las evidencias y las coberturas pertenecen al proyecto y se incluyen con él en el ZIP. Los resultados de la semana 8 no se reutilizan como si correspondieran a esta biblioteca.
 
-La publicación en [GitHub Pages](https://crnahuas.github.io/EFT_S9_Cristian_Nahuas/) se comprobó con REST, GraphQL, portadas, historial, recarga y vista móvil. El registro está en [publicacion-github-pages.json](publicacion-github-pages.json).
+La publicación en [GitHub Pages](https://crnahuas.github.io/EFT_S9_Cristian_Nahua_PFY2202/) se comprobó con REST, GraphQL, portadas, historial, recarga y vista móvil. El registro está en [publicacion-github-pages.json](publicacion-github-pages.json).

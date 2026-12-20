@@ -1,7 +1,7 @@
 # Lecturas para Todos
 
-**Aplicación publicada:** [Abrir la biblioteca](https://crnahuas.github.io/EFT_S9_Cristian_Nahuas/)  
-**Repositorio:** [EFT_S9_Cristian_Nahuas](https://github.com/crnahuas/EFT_S9_Cristian_Nahuas)
+**Aplicación publicada:** [Abrir la biblioteca](https://crnahuas.github.io/EFT_S9_Cristian_Nahua_PFY2202/)  
+**Repositorio:** [EFT_S9_Cristian_Nahua_PFY2202](https://github.com/crnahuas/EFT_S9_Cristian_Nahua_PFY2202)
 
 Biblioteca de consulta desarrollada por **Cristián Nahuas** para la EFT de **Desarrollo Frontend II · PFY2202 · Semana 9**.
 

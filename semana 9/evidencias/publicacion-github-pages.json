@@ -1,8 +1,9 @@
 {
-  "date": "2026-12-20T22:24:38.102Z",
-  "repository": "https://github.com/crnahuas/EFT_S9_Cristian_Nahuas",
-  "url": "https://crnahuas.github.io/EFT_S9_Cristian_Nahuas/",
+  "date": "2026-12-20T22:36:47.521Z",
+  "repository": "https://github.com/crnahuas/EFT_S9_Cristian_Nahua_PFY2202",
+  "url": "https://crnahuas.github.io/EFT_S9_Cristian_Nahua_PFY2202/",
   "branch": "gh-pages",
+  "deploymentCommit": "193c0d48f00c13f16301f4141e862b98f01e8b3d",
   "ok": true,
   "checks": [
     "HTTPS 200",
@@ -18,25 +19,25 @@
   ],
   "requests": [
     {
-      "url": "https://crnahuas.github.io/EFT_S9_Cristian_Nahuas/api/catalog",
+      "url": "https://crnahuas.github.io/EFT_S9_Cristian_Nahua_PFY2202/api/catalog",
       "method": "GET",
       "status": 200
     },
     {
-      "url": "https://crnahuas.github.io/EFT_S9_Cristian_Nahuas/graphql",
+      "url": "https://crnahuas.github.io/EFT_S9_Cristian_Nahua_PFY2202/graphql",
       "method": "POST",
       "status": 200
     },
     {
-      "url": "https://crnahuas.github.io/EFT_S9_Cristian_Nahuas/graphql",
+      "url": "https://crnahuas.github.io/EFT_S9_Cristian_Nahua_PFY2202/graphql",
       "method": "POST",
       "status": 200
     },
     {
-      "url": "https://crnahuas.github.io/EFT_S9_Cristian_Nahuas/graphql",
+      "url": "https://crnahuas.github.io/EFT_S9_Cristian_Nahua_PFY2202/graphql",
       "method": "POST",
       "status": 200
     }
   ],
-  "serviceWorker": "https://crnahuas.github.io/EFT_S9_Cristian_Nahuas/mockServiceWorker.js"
+  "serviceWorker": "https://crnahuas.github.io/EFT_S9_Cristian_Nahua_PFY2202/mockServiceWorker.js"
 }

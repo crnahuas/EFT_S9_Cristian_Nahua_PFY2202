@@ -40,7 +40,7 @@ Ejecuta `node scripts/generar-evidencias.mjs --solo-informe` después de Playwri
 
 ## Pasos externos pendientes
 
-La grabación en Kaltura requiere al alumno y su cuenta institucional. El repositorio público está en [EFT_S9_Cristian_Nahuas](https://github.com/crnahuas/EFT_S9_Cristian_Nahuas) y la aplicación en [GitHub Pages](https://crnahuas.github.io/EFT_S9_Cristian_Nahuas/). La subida a AVA todavía debe realizarse. No se crean repositorios ni se publican archivos automáticamente al ejecutar los comandos locales. El guion está en GUION_KALTURA.md.
+La grabación en Kaltura requiere al alumno y su cuenta institucional. El repositorio público está en [EFT_S9_Cristian_Nahua_PFY2202](https://github.com/crnahuas/EFT_S9_Cristian_Nahua_PFY2202) y la aplicación en [GitHub Pages](https://crnahuas.github.io/EFT_S9_Cristian_Nahua_PFY2202/). La subida a AVA todavía debe realizarse. No se crean repositorios ni se publican archivos automáticamente al ejecutar los comandos locales. El guion está en GUION_KALTURA.md.
 
 Las instrucciones se contradicen entre un comprimido de semana 9 y un HTML con nombre de Semana1. Conserva el comprimido, el documento de capturas, el video y el enlace del repositorio, y confirma el formato definitivo en AVA.
 
@@ -68,7 +68,7 @@ La rama `main` contiene los fuentes, la documentación y las evidencias. La rama
 Para compilar una actualización desde `semana 9/`:
 
 ```bash
-npm run build -- --base /EFT_S9_Cristian_Nahuas/
+npm run build -- --base /EFT_S9_Cristian_Nahua_PFY2202/
 ```
 
 El contenido generado en `semana 9 - material de apoyo/dist/`, incluido `mockServiceWorker.js`, se actualiza en `gh-pages` junto con `.nojekyll`. Un commit nuevo en `main` no reemplaza por sí solo la compilación de esa rama.
