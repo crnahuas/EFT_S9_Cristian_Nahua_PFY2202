@@ -51,4 +51,4 @@ En el navegador MSW deja pasar solicitudes estáticas no manejadas. En Jest, una
 
 ## Estilos
 
-Tailwind se integra con su plugin de Vite. Las páginas usan sus utilidades para rejillas, separación, adaptación y tipografía; `global.css` define los tokens, componentes visuales y detalles de la referencia. Se sirven fotografía, cubiertas y fuentes locales. No se importa la plantilla comercial ni sus scripts. Los controles visibles tienen una acción implementada dentro del alcance de consulta.
+Tailwind se integra con su plugin de Vite. Las páginas usan sus utilidades para rejillas, separación, adaptación y tipografía; `global.css` define los tokens, componentes visuales y detalles de la referencia. Se sirven cubiertas y fuentes locales. No se importa la plantilla comercial ni sus scripts. Los controles visibles tienen una acción implementada dentro del alcance de consulta.

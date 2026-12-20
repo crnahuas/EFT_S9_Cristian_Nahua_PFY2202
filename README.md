@@ -3,7 +3,7 @@
 **Aplicación publicada:** [Abrir la biblioteca](https://crnahuas.github.io/EFT_S9_Cristian_Nahua_PFY2202/)  
 **Repositorio:** [EFT_S9_Cristian_Nahua_PFY2202](https://github.com/crnahuas/EFT_S9_Cristian_Nahua_PFY2202)
 
-Biblioteca de consulta desarrollada por **Cristián Nahuas** para la EFT de **Desarrollo Frontend II · PFY2202 · Semana 9**.
+Biblioteca de consulta desarrollada por **Cristián Nahuas**.
 
 Permite buscar libros por título, autor o ISBN, filtrar por género y disponibilidad, consultar las copias prestadas y revisar los préstamos e historial de cada persona. Cada género muestra un máximo de diez libros después de aplicar la búsqueda. El alcance es de consulta, con acceso directo.
 
@@ -41,8 +41,8 @@ React, React Router, React Redux y Tailwind forman la interfaz. MSW responde a l
 │   └── package.json
 └── semana 9 - material de apoyo/
     ├── README.md
-    ├── docs/                # Pauta, arquitectura, recursos y guiones
-    ├── scripts/             # Generadores de documentos y copia para GitHub
+    ├── docs/                # Arquitectura, pruebas y recursos
+    ├── scripts/             # Generador del PDF de evidencias
     └── requirements-docs.txt
 ```
 
@@ -59,7 +59,7 @@ npm run evidencias
 
 El comando comprueba formato, ESLint, Jest/RTL y Cypress, con coberturas independientes. Inicia y cierra sus propios servidores. Si un puerto está ocupado, se detiene con un mensaje explicativo.
 
-- Jest: la pauta exige más del **70 %** de cobertura.
+- Jest: umbrales configurados del **90 %** en líneas, ramas, funciones y sentencias.
 - Cypress: exige más del **50 %**; se verifican líneas, ramas, funciones y sentencias.
 - Los resultados y su fecha están en [resumen.json](<semana 9/evidencias/resumen.json>).
 - El [PDF de evidencias](<semana 9/evidencias/Cristian_Nahuas_PFY2202_EFT_Capturas.pdf>) reúne las capturas y las mediciones.
@@ -80,16 +80,13 @@ npm run build
 npm run test:navegadores
 ```
 
-El flujo de GitHub Actions está preparado para ejecutar las verificaciones y conservar sus informes como artefactos. Su resultado se comprueba en la pestaña **Actions** después de publicar.
+GitHub Actions ejecuta las verificaciones y conserva sus informes como artefactos.
 
 ## Documentación
 
 - [Guía completa](<semana 9 - material de apoyo/README.md>)
 - [Arquitectura e integraciones](<semana 9 - material de apoyo/docs/INTEGRACION.md>)
-- [Correspondencia con la pauta](<semana 9 - material de apoyo/docs/PAUTA.md>)
 - [Pruebas](<semana 9 - material de apoyo/docs/PRUEBAS.md>)
 - [Fuentes de portadas y recursos](<semana 9 - material de apoyo/docs/RECURSOS.md>)
-- [Guion de presentación](<semana 9 - material de apoyo/docs/GUION_KALTURA.md>)
-- [Entrega y publicación](<semana 9 - material de apoyo/docs/ENTREGA.md>)
 
 Las evidencias forman parte del proyecto. Se incluyen también los diagnósticos anteriores, separados de los resultados vigentes. Las dependencias, cachés, entornos Python, compilaciones y temporales se generan localmente y no se versionan.

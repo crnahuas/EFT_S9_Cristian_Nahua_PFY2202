@@ -3,11 +3,11 @@
 **Aplicación publicada:** [Abrir la biblioteca](https://crnahuas.github.io/EFT_S9_Cristian_Nahua_PFY2202/)  
 **Repositorio público:** [EFT_S9_Cristian_Nahua_PFY2202](https://github.com/crnahuas/EFT_S9_Cristian_Nahua_PFY2202)
 
-La carpeta hermana `semana 9/` contiene la aplicación, las pruebas, `evidencias/`, `coverage/`, `coverage-e2e/` y `test-results/`. Las evidencias forman parte del proyecto, incluidos registros, capturas e informe PDF. Esta carpeta `semana 9 - material de apoyo/` conserva guiones, documentación auxiliar, compilación, entregables y archivo de temporales. Los comandos `npm` de esta guía se ejecutan desde `semana 9/`. Las rutas `src/`, `public/`, `tests/` y `scripts/*.mjs` corresponden a esa carpeta del proyecto.
+La carpeta hermana `semana 9/` contiene la aplicación, las pruebas, `evidencias/`, `coverage/`, `coverage-e2e/` y `test-results/`. Las evidencias forman parte del proyecto, incluidos registros, capturas e informe PDF. Esta carpeta `semana 9 - material de apoyo/` contiene la documentación técnica y las herramientas que generan el PDF de evidencias. Los comandos `npm` de esta guía se ejecutan desde `semana 9/`. Las rutas `src/`, `public/`, `tests/` y `scripts/*.mjs` corresponden a esa carpeta del proyecto.
 
 La distribución conserva las dos carpetas al mismo nivel. `scripts/rutas.cjs` centraliza las salidas y admite una ubicación alternativa mediante `EFT_APOYO_DIR`. Para consultar los informes, ejecuta `npm run informes` desde el proyecto y abre `http://127.0.0.1:4188/evidencias/informe.html`.
 
-Biblioteca de consulta desarrollada para la Evaluación Final Transversal, semana 9 de Desarrollo Frontend II (PFY2202), por Cristián Nahuas. Permite descubrir libros, consultar copias disponibles y prestadas, conocer a sus prestatarios y revisar los préstamos de cada usuario con sus fechas.
+Biblioteca de consulta desarrollada por Cristián Nahuas. Permite descubrir libros, consultar copias disponibles y prestadas, conocer a sus prestatarios y revisar los préstamos de cada usuario con sus fechas.
 
 La interfaz utiliza fondo crema, verde profundo y títulos serif. La búsqueda, las portadas y los datos bibliográficos organizan la navegación. El código y los componentes son propios; las cubiertas de ediciones reales proceden de Open Library y Memoria Chilena, con fuentes registradas en [Recursos](docs/RECURSOS.md).
 
@@ -59,7 +59,7 @@ React, React Router, Redux Toolkit con React Redux, Tailwind CSS, REST, GraphQL 
 | `src/mocks/`          | Un solo conjunto de datos, relaciones y handlers usados por navegador y Jest.   |
 | `src/bootstrap.jsx`   | Arranque exportado y testeable; espera a MSW antes de montar React.             |
 | `tests/` y `cypress/` | Pruebas unitarias, integradas y recorridos completos.                           |
-| `docs/`               | Integración, pruebas, pauta, guion Kaltura y entrega.                           |
+| `docs/`               | Arquitectura, contratos, pruebas y recursos.                                    |
 
 [Arquitectura e integración](docs/INTEGRACION.md) describe los contratos y las decisiones sobre disponibilidad y estado.
 
@@ -72,7 +72,7 @@ npm run evidencias
 
 El comando verifica Prettier, ejecuta ESLint sin advertencias, Jest/RTL con cobertura y ambos specs Cypress en una única suite. Compila, inicia y cierra los servidores de desarrollo y producción automáticamente. Necesita los puertos 5179 y 4189 libres. Si alguno está ocupado, el comando se detiene antes de iniciar Cypress y conserva las evidencias anteriores. Detén el servidor de esa terminal con Ctrl+C y vuelve a ejecutar. Usa Electron, incluido con Cypress; para seleccionar otra instalación disponible puede usarse `CYPRESS_BROWSER=chrome npm run evidencias`.
 
-Jest exige al menos **90%** en sentencias, ramas, funciones y líneas, por encima del mínimo académico superior al 70%. Cypress mide **cobertura de código E2E por separado**, con instrumentación Istanbul sobre los JS y JSX de `src/`, y exige **más del 50% en las cuatro métricas**. Los casos deben pasar sin omisiones ni pendientes. La cobertura E2E de desarrollo no se mezcla con Jest; la prueba de producción utiliza la compilación normal, sin instrumentación.
+Jest exige al menos **90%** en sentencias, ramas, funciones y líneas. Cypress mide **cobertura de código E2E por separado**, con instrumentación Istanbul sobre los JS y JSX de `src/`, y exige **más del 50% en las cuatro métricas**. Los casos deben pasar sin omisiones ni pendientes. La cobertura E2E de desarrollo no se mezcla con Jest; la prueba de producción utiliza la compilación normal, sin instrumentación.
 
 Abre [el informe verificable](<../semana 9/evidencias/informe.html>), [el resumen JSON](<../semana 9/evidencias/resumen.json>), [la cobertura Jest](<../semana 9/coverage/index.html>) y [la cobertura E2E](<../semana 9/coverage-e2e/index.html>). Los porcentajes reales y las fechas provienen de la ejecución, no se fijan manualmente en esta guía. [Pruebas](docs/PRUEBAS.md) incluye los escenarios y la matriz funcional.
 
@@ -101,24 +101,32 @@ Genera capturas y resultados en `evidencias/`. Para abrir Cypress de forma inter
 | `npm run evidencias`                      | Verificación principal, logs, capturas e informe.                        |
 | `npm run entrega`                         | Comprimido con fuentes, pruebas, documentación y evidencias verificadas. |
 
-## Preparar la publicación en GitHub
+## Compilar
 
-La [guía para GitHub](docs/SUBIR_A_GITHUB.md) indica qué carpeta publicar y cómo conectar el repositorio remoto. La copia de publicación conserva el código, la documentación y las evidencias, con un README en la raíz.
+Desde `semana 9/`:
 
-## Preparar la entrega
+```bash
+npm run build
+npm run preview
+```
 
-El ZIP incluye el código y el material de apoyo en carpetas distintas. La documentación permanece disponible para la entrega y publicación del repositorio.
+La compilación se guarda en `semana 9 - material de apoyo/dist/`. La vista previa está en `http://127.0.0.1:4189/`. Para la ruta del sitio publicado, el parámetro de Vite es `--base /EFT_S9_Cristian_Nahua_PFY2202/`.
 
-El [documento adicional de capturas](<../semana 9/evidencias/Cristian_Nahuas_PFY2202_EFT_Capturas.pdf>) reúne vistas del sistema y los resultados medidos.
+## Documento de evidencias
 
-La [matriz de la pauta](docs/PAUTA.md) relaciona sus ocho criterios con código y evidencias. El [guion Kaltura](docs/GUION_KALTURA.md) guía la demostración. [Entrega y publicación](docs/ENTREGA.md) explica el comprimido y lo que debe completarse en los servicios externos.
+El [PDF de evidencias](<../semana 9/evidencias/Cristian_Nahuas_PFY2202_EFT_Capturas.pdf>) reúne capturas del sistema y las mediciones de las pruebas. Se genera desde `evidencias/resumen.json` y las imágenes de `evidencias/capturas/`.
 
-Para ensayar la narración, la [copia de lectura](docs/GUION_LECTURA.txt) separa lo que debes decir de las acciones de pantalla del guion completo.
+Para regenerarlo desde esta carpeta de documentación:
 
-La [vista para pantalla secundaria](docs/GUION_PANTALLA.html) se abre directamente en el navegador, sin servidor. Incluye letra grande ajustable, las acciones al lado de la narración, navegación por escena, pantalla completa y desplazamiento automático. Para actualizarla después de editar el guion, ejecuta `python3 scripts/generar-guion-pantalla.py` desde esta carpeta de material de apoyo.
+```bash
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements-docs.txt
+.venv/bin/python scripts/generar-documento.py
+```
 
-El [checklist de grabación y entrega](docs/CHECKLIST_GRABACION_ENTREGA.md) distingue las comprobaciones realizadas de las demostraciones, publicaciones y entregas pendientes.
+## Documentación técnica
 
-La [revisión de cumplimiento](docs/REVISION_EFT.md) registra los requisitos comprobados, las coberturas medidas y los pasos externos pendientes.
-
-La aplicación y el repositorio público están publicados. La grabación personal en Kaltura y la carga en AVA son pasos externos pendientes. El texto de entrega de las instrucciones menciona un HTML con nombre de Semana1, pese a tratarse de la EFT de semana 9: confirma con el docente el nombre final sin alterar el contenido del proyecto.
+- [Arquitectura y contratos](docs/INTEGRACION.md)
+- [Pruebas automatizadas](docs/PRUEBAS.md)
+- [Recursos visuales y fuentes](docs/RECURSOS.md)
+- [Procedencia de las portadas](docs/PORTADAS.json)

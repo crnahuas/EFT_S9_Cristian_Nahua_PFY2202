@@ -1,4 +1,4 @@
-# Pruebas y criterios verificables
+# Pruebas automatizadas
 
 **Ubicación de archivos:** las rutas de código corresponden a la carpeta hermana `semana 9/`; la documentación auxiliar está en `semana 9 - material de apoyo/` y los resultados de pruebas y evidencias están dentro del proyecto. Los comandos `npm` se ejecutan desde el proyecto. Los informes se abren con `npm run informes` en `http://127.0.0.1:4188/evidencias/informe.html`.
 
@@ -39,14 +39,12 @@ Los nueve recorridos están en `recorridos.cy.js` (01-08) y `produccion.cy.js` (
 
 ## Dos coberturas independientes
 
-- **Jest:** `coverage/coverage-summary.json` e informe HTML. Umbral interno del 90%, superior al 70% solicitado.
-- **Cypress:** `coverage-e2e/coverage-summary.json` e informe HTML. El servidor de desarrollo de pruebas se inicia con `VITE_COVERAGE=true`. `vite-plugin-istanbul` instrumenta los JS/JSX de `src/`; la suite recoge `window.__coverage__` después de cada caso y combina las muestras con Istanbul. Se generan HTML, JSON y LCOV; un porcentaje menor o igual al 50% en cualquiera de las cuatro métricas hace fallar el proceso.
+- **Jest:** `coverage/coverage-summary.json` e informe HTML. Umbral configurado del 90% en las cuatro métricas.
+- **Cypress:** `coverage-e2e/coverage-summary.json` e informe HTML. El servidor de desarrollo de pruebas se inicia con `VITE_COVERAGE=true`. `vite-plugin-istanbul` instrumenta los JS/JSX de `src/`; la suite captura `window.__coverage__` como JSON después de cada caso y combina las muestras con Istanbul. La captura separa los contadores enviados de las actualizaciones que todavía realice la aplicación. Se generan HTML, JSON y LCOV; un porcentaje menor o igual al 50% en cualquiera de las cuatro métricas hace fallar el proceso.
 
 La medición E2E incluye el código cargado de la aplicación, hooks, estado, servicios, arranque y mocks. App importa todas las páginas y el arranque carga los mocks, por lo que las rutas de la aplicación participan en la medición. Se recoge el estado de cobertura de la página al terminar cada caso: no se garantiza retener todas las instrucciones ejecutadas antes de una recarga o de otro cy.visit dentro del mismo caso. Esta limitación puede subestimar cobertura, no justifica atribuir instrucciones no registradas. El informe por archivo permite verificar su alcance.
 
 La compilación normal de producción no se instrumenta. Sus recorridos verifican comportamiento, pero no se suman al informe de cobertura E2E. No se mezclan porcentajes de Jest y Cypress, y aprobar nueve de nueve casos no se presenta como 100% de cobertura.
-
-La pauta no define cuál métrica representa su cobertura E2E. Se documentan las cuatro y se exige superar el 50% en todas, además de esta matriz de requisitos. Esta es una decisión de implementación; el docente puede precisar su interpretación.
 
 ## Revisión en navegadores
 

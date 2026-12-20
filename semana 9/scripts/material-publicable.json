@@ -1,0 +1,9 @@
+[
+  "README.md",
+  "requirements-docs.txt",
+  "docs/INTEGRACION.md",
+  "docs/PRUEBAS.md",
+  "docs/RECURSOS.md",
+  "docs/PORTADAS.json",
+  "scripts/generar-documento.py"
+]

@@ -39,7 +39,7 @@ for _, filename, _ in figures:
     if not (EVIDENCE_ROOT / 'capturas' / filename).exists():
         raise SystemExit(f'Falta {filename}: ejecuta npm run test:navegadores.')
 pdf = canvas.Canvas(str(output), pagesize=(width, height))
-pdf.setTitle('Lecturas para Todos - Evidencias EFT PFY2202')
+pdf.setTitle('Lecturas para Todos - Evidencias')
 pdf.setAuthor('Cristián Nahuas')
 pdf.setSubject('Aplicación React, integraciones mock y pruebas de la biblioteca')
 
@@ -47,7 +47,7 @@ pdf.setSubject('Aplicación React, integraciones mock y pruebas de la biblioteca
 def frame(page, title, subtitle):
     pdf.setFillColor(navy)
     pdf.setFont('Helvetica-Bold', 9)
-    pdf.drawString(42, height - 35, 'PFY2202 / EVALUACIÓN FINAL TRANSVERSAL / SEMANA 9')
+    pdf.drawString(42, height - 35, 'LECTURAS PARA TODOS / VERIFICACIÓN DE LA APLICACIÓN')
     pdf.setFont('Helvetica-Bold', 22)
     pdf.drawString(42, height - 72, title)
     pdf.setFillColor(gray)
@@ -94,7 +94,7 @@ pdf.setFont('Helvetica', 9)
 pdf.setFillColor(gray)
 pdf.drawString(42, 96, 'Los informes de Jest y E2E se miden por separado. Las capturas siguientes proceden de la aplicación ejecutada.')
 pdf.drawString(42, 78, 'Fuentes de verificación: evidencias/resumen.json, logs, capturas y reportes de cobertura incluidos en el proyecto.')
-pdf.drawString(42, 60, 'La grabación personal en Kaltura y la entrega en AVA son pasos externos pendientes.')
+pdf.drawString(42, 60, 'El catálogo utiliza REST; los detalles de libros y usuarios se consultan mediante GraphQL.')
 pdf.showPage()
 for page, (title, filename, caption) in enumerate(figures, start=2):
     frame(page, title, 'Captura original de Chromium; sin alterar el contenido de la aplicación')

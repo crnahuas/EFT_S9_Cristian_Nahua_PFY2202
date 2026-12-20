@@ -14,6 +14,12 @@ import { createHash } from "node:crypto";
 import path from "node:path";
 import paths from "./rutas.cjs";
 const { PROJECT_ROOT, SUPPORT_ROOT, EVIDENCE_DIR, DELIVERY_DIR } = paths;
+const supportContent = JSON.parse(
+  await readFile(
+    path.join(PROJECT_ROOT, "scripts/material-publicable.json"),
+    "utf8",
+  ),
+);
 const summary = JSON.parse(
   await readFile(path.join(EVIDENCE_DIR, "resumen.json"), "utf8"),
 );
@@ -62,11 +68,12 @@ try {
         path.join(PROJECT_ROOT, entry.name),
         path.join(project, entry.name),
       );
-  for (const name of ["README.md", "requirements-docs.txt", "docs", "scripts"])
+  for (const name of supportContent) {
+    await mkdir(path.dirname(path.join(support, name)), { recursive: true });
     await cp(path.join(SUPPORT_ROOT, name), path.join(support, name), {
-      recursive: true,
       filter: allowed,
     });
+  }
   await rm(temporary, { force: true });
   const archive = spawn("zip", ["-qr", temporary, projectName, supportName], {
     cwd: stage,
