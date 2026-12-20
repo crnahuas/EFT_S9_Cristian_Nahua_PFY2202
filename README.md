@@ -84,6 +84,5 @@ GitHub Actions ejecuta las verificaciones y conserva sus informes como artefacto
 - [Guía completa](<semana 9/README.md>)
 - [Arquitectura e integraciones](<semana 9/docs/INTEGRACION.md>)
 - [Pruebas](<semana 9/docs/PRUEBAS.md>)
-- [Fuentes de portadas y recursos](<semana 9/docs/RECURSOS.md>)
 
 Las evidencias forman parte del proyecto. Se incluyen también los diagnósticos anteriores, separados de los resultados vigentes. Las dependencias, cachés, entornos Python, compilaciones y temporales se generan localmente y no se versionan.
